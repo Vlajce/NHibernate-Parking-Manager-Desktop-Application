@@ -1,0 +1,21 @@
+Uocen je propust u I delu projekta ko veze IZDAJE_SE izmedju Vlasnika i Pretplatne Karte,
+gde smo permutovali strane na kojima se stavlja oznaka za kardinalnost. Stavljeno je Karta:Vlasni - (1:N) umesto
+N:1.
+
+Zbog toga se javljaju izmene u EER modelu, relacionoj bazi i sql naredbama za kreiranje tabela i unos podataka.
+Svi izmenjeni fajlovi se nalaze u okviru ovog projekta.
+
+Izmene:
+U tabeli OSOBA:
+-Prevodjenje alternativom D je promenjeno u prevodjenje alternativom C pomocu atributa Tip_Osobe.
+-Uklonjen FOperater, Fvlasnik,Datum_od i Datum_do i dodat atribut Tip_Osobe
+
+U tabeli KARTA:
+-ID_VOZILA vise nije NOT NULL jer se kardinalnost N nalazi na strani ovog entiteta pa atributi veze prelaze u ovu tabelu
+kao i strani kljuc tabele OSOBA
+-Dodat Datum_od i Datum_do kao i IdVlasnika
+
+Kod SQL naredbi za kreiranje tabela izbacen Alter Table za dodavanje stranog kljuca ka karti.
+
+Promenjena totalna participacija vozila u vezi izmedju vozila i parking mesta u parcijalnu.
+

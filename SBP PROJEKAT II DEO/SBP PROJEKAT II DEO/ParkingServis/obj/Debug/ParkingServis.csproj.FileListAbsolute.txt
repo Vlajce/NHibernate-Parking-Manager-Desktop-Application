@@ -1,0 +1,689 @@
+C:\Users\ludil\OneDrive\Desktop\Visual\ParkingServis\bin\Debug\ParkingServis.exe.config
+C:\Users\ludil\OneDrive\Desktop\Visual\ParkingServis\bin\Debug\ParkingServis.exe
+C:\Users\ludil\OneDrive\Desktop\Visual\ParkingServis\bin\Debug\ParkingServis.pdb
+C:\Users\ludil\OneDrive\Desktop\Visual\ParkingServis\bin\Debug\Antlr3.Runtime.dll
+C:\Users\ludil\OneDrive\Desktop\Visual\ParkingServis\bin\Debug\FluentNHibernate.dll
+C:\Users\ludil\OneDrive\Desktop\Visual\ParkingServis\bin\Debug\Iesi.Collections.dll
+C:\Users\ludil\OneDrive\Desktop\Visual\ParkingServis\bin\Debug\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\ludil\OneDrive\Desktop\Visual\ParkingServis\bin\Debug\NHibernate.dll
+C:\Users\ludil\OneDrive\Desktop\Visual\ParkingServis\bin\Debug\Oracle.ManagedDataAccess.dll
+C:\Users\ludil\OneDrive\Desktop\Visual\ParkingServis\bin\Debug\Remotion.Linq.dll
+C:\Users\ludil\OneDrive\Desktop\Visual\ParkingServis\bin\Debug\Remotion.Linq.EagerFetching.dll
+C:\Users\ludil\OneDrive\Desktop\Visual\ParkingServis\bin\Debug\System.Buffers.dll
+C:\Users\ludil\OneDrive\Desktop\Visual\ParkingServis\bin\Debug\System.Diagnostics.DiagnosticSource.dll
+C:\Users\ludil\OneDrive\Desktop\Visual\ParkingServis\bin\Debug\System.Formats.Asn1.dll
+C:\Users\ludil\OneDrive\Desktop\Visual\ParkingServis\bin\Debug\System.Memory.dll
+C:\Users\ludil\OneDrive\Desktop\Visual\ParkingServis\bin\Debug\System.Numerics.Vectors.dll
+C:\Users\ludil\OneDrive\Desktop\Visual\ParkingServis\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+C:\Users\ludil\OneDrive\Desktop\Visual\ParkingServis\bin\Debug\System.Text.Encodings.Web.dll
+C:\Users\ludil\OneDrive\Desktop\Visual\ParkingServis\bin\Debug\System.Text.Json.dll
+C:\Users\ludil\OneDrive\Desktop\Visual\ParkingServis\bin\Debug\System.Threading.Tasks.Extensions.dll
+C:\Users\ludil\OneDrive\Desktop\Visual\ParkingServis\bin\Debug\System.ValueTuple.dll
+C:\Users\ludil\OneDrive\Desktop\Visual\ParkingServis\bin\Debug\Antlr3.Runtime.xml
+C:\Users\ludil\OneDrive\Desktop\Visual\ParkingServis\bin\Debug\FluentNHibernate.pdb
+C:\Users\ludil\OneDrive\Desktop\Visual\ParkingServis\bin\Debug\FluentNHibernate.xml
+C:\Users\ludil\OneDrive\Desktop\Visual\ParkingServis\bin\Debug\Iesi.Collections.xml
+C:\Users\ludil\OneDrive\Desktop\Visual\ParkingServis\bin\Debug\Microsoft.Bcl.AsyncInterfaces.xml
+C:\Users\ludil\OneDrive\Desktop\Visual\ParkingServis\bin\Debug\NHibernate.xml
+C:\Users\ludil\OneDrive\Desktop\Visual\ParkingServis\bin\Debug\Remotion.Linq.xml
+C:\Users\ludil\OneDrive\Desktop\Visual\ParkingServis\bin\Debug\Remotion.Linq.EagerFetching.xml
+C:\Users\ludil\OneDrive\Desktop\Visual\ParkingServis\bin\Debug\System.Buffers.xml
+C:\Users\ludil\OneDrive\Desktop\Visual\ParkingServis\bin\Debug\System.Diagnostics.DiagnosticSource.xml
+C:\Users\ludil\OneDrive\Desktop\Visual\ParkingServis\bin\Debug\System.Formats.Asn1.xml
+C:\Users\ludil\OneDrive\Desktop\Visual\ParkingServis\bin\Debug\System.Memory.xml
+C:\Users\ludil\OneDrive\Desktop\Visual\ParkingServis\bin\Debug\System.Numerics.Vectors.xml
+C:\Users\ludil\OneDrive\Desktop\Visual\ParkingServis\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+C:\Users\ludil\OneDrive\Desktop\Visual\ParkingServis\bin\Debug\System.Text.Encodings.Web.xml
+C:\Users\ludil\OneDrive\Desktop\Visual\ParkingServis\bin\Debug\System.Text.Json.xml
+C:\Users\ludil\OneDrive\Desktop\Visual\ParkingServis\bin\Debug\System.Threading.Tasks.Extensions.xml
+C:\Users\ludil\OneDrive\Desktop\Visual\ParkingServis\bin\Debug\System.ValueTuple.xml
+C:\Users\ludil\OneDrive\Desktop\Visual\ParkingServis\obj\Debug\ParkingServis.csproj.AssemblyReference.cache
+C:\Users\ludil\OneDrive\Desktop\Visual\ParkingServis\obj\Debug\ParkingServis.csproj.SuggestedBindingRedirects.cache
+C:\Users\ludil\OneDrive\Desktop\Visual\ParkingServis\obj\Debug\ParkingServis.Form1.resources
+C:\Users\ludil\OneDrive\Desktop\Visual\ParkingServis\obj\Debug\ParkingServis.Properties.Resources.resources
+C:\Users\ludil\OneDrive\Desktop\Visual\ParkingServis\obj\Debug\ParkingServis.csproj.GenerateResource.cache
+C:\Users\ludil\OneDrive\Desktop\Visual\ParkingServis\obj\Debug\ParkingServis.csproj.CoreCompileInputs.cache
+C:\Users\ludil\OneDrive\Desktop\Visual\ParkingServis\obj\Debug\ParkingServis.csproj.CopyComplete
+C:\Users\ludil\OneDrive\Desktop\Visual\ParkingServis\obj\Debug\ParkingServis.exe
+C:\Users\ludil\OneDrive\Desktop\Visual\ParkingServis\obj\Debug\ParkingServis.pdb
+C:\Users\user\Desktop\SBP PROJEKAT II DEO\ParkingServis\bin\Debug\ParkingServis.exe.config
+C:\Users\user\Desktop\SBP PROJEKAT II DEO\ParkingServis\bin\Debug\ParkingServis.exe
+C:\Users\user\Desktop\SBP PROJEKAT II DEO\ParkingServis\bin\Debug\ParkingServis.pdb
+C:\Users\user\Desktop\SBP PROJEKAT II DEO\ParkingServis\bin\Debug\Antlr3.Runtime.dll
+C:\Users\user\Desktop\SBP PROJEKAT II DEO\ParkingServis\bin\Debug\FluentNHibernate.dll
+C:\Users\user\Desktop\SBP PROJEKAT II DEO\ParkingServis\bin\Debug\Iesi.Collections.dll
+C:\Users\user\Desktop\SBP PROJEKAT II DEO\ParkingServis\bin\Debug\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\user\Desktop\SBP PROJEKAT II DEO\ParkingServis\bin\Debug\NHibernate.dll
+C:\Users\user\Desktop\SBP PROJEKAT II DEO\ParkingServis\bin\Debug\Oracle.ManagedDataAccess.dll
+C:\Users\user\Desktop\SBP PROJEKAT II DEO\ParkingServis\bin\Debug\Remotion.Linq.dll
+C:\Users\user\Desktop\SBP PROJEKAT II DEO\ParkingServis\bin\Debug\Remotion.Linq.EagerFetching.dll
+C:\Users\user\Desktop\SBP PROJEKAT II DEO\ParkingServis\bin\Debug\System.Buffers.dll
+C:\Users\user\Desktop\SBP PROJEKAT II DEO\ParkingServis\bin\Debug\System.Diagnostics.DiagnosticSource.dll
+C:\Users\user\Desktop\SBP PROJEKAT II DEO\ParkingServis\bin\Debug\System.Formats.Asn1.dll
+C:\Users\user\Desktop\SBP PROJEKAT II DEO\ParkingServis\bin\Debug\System.Memory.dll
+C:\Users\user\Desktop\SBP PROJEKAT II DEO\ParkingServis\bin\Debug\System.Numerics.Vectors.dll
+C:\Users\user\Desktop\SBP PROJEKAT II DEO\ParkingServis\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+C:\Users\user\Desktop\SBP PROJEKAT II DEO\ParkingServis\bin\Debug\System.Text.Encodings.Web.dll
+C:\Users\user\Desktop\SBP PROJEKAT II DEO\ParkingServis\bin\Debug\System.Text.Json.dll
+C:\Users\user\Desktop\SBP PROJEKAT II DEO\ParkingServis\bin\Debug\System.Threading.Tasks.Extensions.dll
+C:\Users\user\Desktop\SBP PROJEKAT II DEO\ParkingServis\bin\Debug\System.ValueTuple.dll
+C:\Users\user\Desktop\SBP PROJEKAT II DEO\ParkingServis\bin\Debug\Antlr3.Runtime.xml
+C:\Users\user\Desktop\SBP PROJEKAT II DEO\ParkingServis\bin\Debug\FluentNHibernate.pdb
+C:\Users\user\Desktop\SBP PROJEKAT II DEO\ParkingServis\bin\Debug\FluentNHibernate.xml
+C:\Users\user\Desktop\SBP PROJEKAT II DEO\ParkingServis\bin\Debug\Iesi.Collections.xml
+C:\Users\user\Desktop\SBP PROJEKAT II DEO\ParkingServis\bin\Debug\Microsoft.Bcl.AsyncInterfaces.xml
+C:\Users\user\Desktop\SBP PROJEKAT II DEO\ParkingServis\bin\Debug\NHibernate.xml
+C:\Users\user\Desktop\SBP PROJEKAT II DEO\ParkingServis\bin\Debug\Remotion.Linq.xml
+C:\Users\user\Desktop\SBP PROJEKAT II DEO\ParkingServis\bin\Debug\Remotion.Linq.EagerFetching.xml
+C:\Users\user\Desktop\SBP PROJEKAT II DEO\ParkingServis\bin\Debug\System.Buffers.xml
+C:\Users\user\Desktop\SBP PROJEKAT II DEO\ParkingServis\bin\Debug\System.Diagnostics.DiagnosticSource.xml
+C:\Users\user\Desktop\SBP PROJEKAT II DEO\ParkingServis\bin\Debug\System.Formats.Asn1.xml
+C:\Users\user\Desktop\SBP PROJEKAT II DEO\ParkingServis\bin\Debug\System.Memory.xml
+C:\Users\user\Desktop\SBP PROJEKAT II DEO\ParkingServis\bin\Debug\System.Numerics.Vectors.xml
+C:\Users\user\Desktop\SBP PROJEKAT II DEO\ParkingServis\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+C:\Users\user\Desktop\SBP PROJEKAT II DEO\ParkingServis\bin\Debug\System.Text.Encodings.Web.xml
+C:\Users\user\Desktop\SBP PROJEKAT II DEO\ParkingServis\bin\Debug\System.Text.Json.xml
+C:\Users\user\Desktop\SBP PROJEKAT II DEO\ParkingServis\bin\Debug\System.Threading.Tasks.Extensions.xml
+C:\Users\user\Desktop\SBP PROJEKAT II DEO\ParkingServis\bin\Debug\System.ValueTuple.xml
+C:\Users\user\Desktop\SBP PROJEKAT II DEO\ParkingServis\obj\Debug\ParkingServis.csproj.AssemblyReference.cache
+C:\Users\user\Desktop\SBP PROJEKAT II DEO\ParkingServis\obj\Debug\ParkingServis.csproj.SuggestedBindingRedirects.cache
+C:\Users\user\Desktop\SBP PROJEKAT II DEO\ParkingServis\obj\Debug\ParkingServis.Form1.resources
+C:\Users\user\Desktop\SBP PROJEKAT II DEO\ParkingServis\obj\Debug\ParkingServis.Properties.Resources.resources
+C:\Users\user\Desktop\SBP PROJEKAT II DEO\ParkingServis\obj\Debug\ParkingServis.csproj.GenerateResource.cache
+C:\Users\user\Desktop\SBP PROJEKAT II DEO\ParkingServis\obj\Debug\ParkingServis.csproj.CoreCompileInputs.cache
+C:\Users\user\Desktop\SBP PROJEKAT II DEO\ParkingServis\obj\Debug\ParkingServis.csproj.CopyComplete
+C:\Users\user\Desktop\SBP PROJEKAT II DEO\ParkingServis\obj\Debug\ParkingServis.exe
+C:\Users\user\Desktop\SBP PROJEKAT II DEO\ParkingServis\obj\Debug\ParkingServis.pdb
+C:\Users\user\Desktop\SBP PROJEKAT II DEO\ParkingServis\obj\Debug\ParkingServis.Forme.DodajPretplatnuKartu.resources
+C:\Users\user\Desktop\SBP PROJEKAT II DEO\ParkingServis\obj\Debug\ParkingServis.Forme.Karte.resources
+C:\Users\user\Desktop\SBP PROJEKAT II DEO\ParkingServis\obj\Debug\ParkingServis.Forme.KartePojedinacne.resources
+C:\Users\user\Desktop\SBP PROJEKAT II DEO\ParkingServis\obj\Debug\ParkingServis.Forme.KartePretplatne.resources
+C:\Users\user\Desktop\SBP PROJEKAT II DEO\ParkingServis\obj\Debug\ParkingServis.Forme.AzurirajPretplatnuKartu.resources
+C:\Users\ludil\OneDrive\Desktop\ParkingServis_1\ParkingServis\bin\Debug\ParkingServis.exe.config
+C:\Users\ludil\OneDrive\Desktop\ParkingServis_1\ParkingServis\bin\Debug\ParkingServis.exe
+C:\Users\ludil\OneDrive\Desktop\ParkingServis_1\ParkingServis\bin\Debug\ParkingServis.pdb
+C:\Users\ludil\OneDrive\Desktop\ParkingServis_1\ParkingServis\bin\Debug\Antlr3.Runtime.dll
+C:\Users\ludil\OneDrive\Desktop\ParkingServis_1\ParkingServis\bin\Debug\FluentNHibernate.dll
+C:\Users\ludil\OneDrive\Desktop\ParkingServis_1\ParkingServis\bin\Debug\Iesi.Collections.dll
+C:\Users\ludil\OneDrive\Desktop\ParkingServis_1\ParkingServis\bin\Debug\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\ludil\OneDrive\Desktop\ParkingServis_1\ParkingServis\bin\Debug\NHibernate.dll
+C:\Users\ludil\OneDrive\Desktop\ParkingServis_1\ParkingServis\bin\Debug\Oracle.ManagedDataAccess.dll
+C:\Users\ludil\OneDrive\Desktop\ParkingServis_1\ParkingServis\bin\Debug\Remotion.Linq.dll
+C:\Users\ludil\OneDrive\Desktop\ParkingServis_1\ParkingServis\bin\Debug\Remotion.Linq.EagerFetching.dll
+C:\Users\ludil\OneDrive\Desktop\ParkingServis_1\ParkingServis\bin\Debug\System.Buffers.dll
+C:\Users\ludil\OneDrive\Desktop\ParkingServis_1\ParkingServis\bin\Debug\System.Diagnostics.DiagnosticSource.dll
+C:\Users\ludil\OneDrive\Desktop\ParkingServis_1\ParkingServis\bin\Debug\System.Formats.Asn1.dll
+C:\Users\ludil\OneDrive\Desktop\ParkingServis_1\ParkingServis\bin\Debug\System.Memory.dll
+C:\Users\ludil\OneDrive\Desktop\ParkingServis_1\ParkingServis\bin\Debug\System.Numerics.Vectors.dll
+C:\Users\ludil\OneDrive\Desktop\ParkingServis_1\ParkingServis\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+C:\Users\ludil\OneDrive\Desktop\ParkingServis_1\ParkingServis\bin\Debug\System.Text.Encodings.Web.dll
+C:\Users\ludil\OneDrive\Desktop\ParkingServis_1\ParkingServis\bin\Debug\System.Text.Json.dll
+C:\Users\ludil\OneDrive\Desktop\ParkingServis_1\ParkingServis\bin\Debug\System.Threading.Tasks.Extensions.dll
+C:\Users\ludil\OneDrive\Desktop\ParkingServis_1\ParkingServis\bin\Debug\System.ValueTuple.dll
+C:\Users\ludil\OneDrive\Desktop\ParkingServis_1\ParkingServis\bin\Debug\Antlr3.Runtime.xml
+C:\Users\ludil\OneDrive\Desktop\ParkingServis_1\ParkingServis\bin\Debug\FluentNHibernate.pdb
+C:\Users\ludil\OneDrive\Desktop\ParkingServis_1\ParkingServis\bin\Debug\FluentNHibernate.xml
+C:\Users\ludil\OneDrive\Desktop\ParkingServis_1\ParkingServis\bin\Debug\Iesi.Collections.xml
+C:\Users\ludil\OneDrive\Desktop\ParkingServis_1\ParkingServis\bin\Debug\Microsoft.Bcl.AsyncInterfaces.xml
+C:\Users\ludil\OneDrive\Desktop\ParkingServis_1\ParkingServis\bin\Debug\NHibernate.xml
+C:\Users\ludil\OneDrive\Desktop\ParkingServis_1\ParkingServis\bin\Debug\Remotion.Linq.xml
+C:\Users\ludil\OneDrive\Desktop\ParkingServis_1\ParkingServis\bin\Debug\Remotion.Linq.EagerFetching.xml
+C:\Users\ludil\OneDrive\Desktop\ParkingServis_1\ParkingServis\bin\Debug\System.Buffers.xml
+C:\Users\ludil\OneDrive\Desktop\ParkingServis_1\ParkingServis\bin\Debug\System.Diagnostics.DiagnosticSource.xml
+C:\Users\ludil\OneDrive\Desktop\ParkingServis_1\ParkingServis\bin\Debug\System.Formats.Asn1.xml
+C:\Users\ludil\OneDrive\Desktop\ParkingServis_1\ParkingServis\bin\Debug\System.Memory.xml
+C:\Users\ludil\OneDrive\Desktop\ParkingServis_1\ParkingServis\bin\Debug\System.Numerics.Vectors.xml
+C:\Users\ludil\OneDrive\Desktop\ParkingServis_1\ParkingServis\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+C:\Users\ludil\OneDrive\Desktop\ParkingServis_1\ParkingServis\bin\Debug\System.Text.Encodings.Web.xml
+C:\Users\ludil\OneDrive\Desktop\ParkingServis_1\ParkingServis\bin\Debug\System.Text.Json.xml
+C:\Users\ludil\OneDrive\Desktop\ParkingServis_1\ParkingServis\bin\Debug\System.Threading.Tasks.Extensions.xml
+C:\Users\ludil\OneDrive\Desktop\ParkingServis_1\ParkingServis\bin\Debug\System.ValueTuple.xml
+C:\Users\ludil\OneDrive\Desktop\ParkingServis_1\ParkingServis\obj\Debug\ParkingServis.csproj.AssemblyReference.cache
+C:\Users\ludil\OneDrive\Desktop\ParkingServis_1\ParkingServis\obj\Debug\ParkingServis.csproj.SuggestedBindingRedirects.cache
+C:\Users\ludil\OneDrive\Desktop\ParkingServis_1\ParkingServis\obj\Debug\ParkingServis.Form1.resources
+C:\Users\ludil\OneDrive\Desktop\ParkingServis_1\ParkingServis\obj\Debug\ParkingServis.Forme.AzurirajPretplatnuKartu.resources
+C:\Users\ludil\OneDrive\Desktop\ParkingServis_1\ParkingServis\obj\Debug\ParkingServis.Forme.DodajPretplatnuKartu.resources
+C:\Users\ludil\OneDrive\Desktop\ParkingServis_1\ParkingServis\obj\Debug\ParkingServis.Forme.Karte.resources
+C:\Users\ludil\OneDrive\Desktop\ParkingServis_1\ParkingServis\obj\Debug\ParkingServis.Forme.KartePojedinacne.resources
+C:\Users\ludil\OneDrive\Desktop\ParkingServis_1\ParkingServis\obj\Debug\ParkingServis.Forme.KartePretplatne.resources
+C:\Users\ludil\OneDrive\Desktop\ParkingServis_1\ParkingServis\obj\Debug\ParkingServis.Forme.MainForma.resources
+C:\Users\ludil\OneDrive\Desktop\ParkingServis_1\ParkingServis\obj\Debug\ParkingServis.Forme.SpisakSvihParkingMestaForma.resources
+C:\Users\ludil\OneDrive\Desktop\ParkingServis_1\ParkingServis\obj\Debug\ParkingServis.Properties.Resources.resources
+C:\Users\ludil\OneDrive\Desktop\ParkingServis_1\ParkingServis\obj\Debug\ParkingServis.csproj.GenerateResource.cache
+C:\Users\ludil\OneDrive\Desktop\ParkingServis_1\ParkingServis\obj\Debug\ParkingServis.csproj.CoreCompileInputs.cache
+C:\Users\ludil\OneDrive\Desktop\ParkingServis_1\ParkingServis\obj\Debug\ParkingServis.csproj.CopyComplete
+C:\Users\ludil\OneDrive\Desktop\ParkingServis_1\ParkingServis\obj\Debug\ParkingServis.exe
+C:\Users\ludil\OneDrive\Desktop\ParkingServis_1\ParkingServis\obj\Debug\ParkingServis.pdb
+C:\Users\ludil\OneDrive\Desktop\ParkingServis_1\ParkingServis\obj\Debug\ParkingServis.Forme.IzaberiPM.resources
+C:\Users\ludil\OneDrive\Desktop\ParkingServis_1\ParkingServis\obj\Debug\ParkingServis.Forme.Operater.resources
+C:\Users\ludil\OneDrive\Desktop\ParkingServis_1\ParkingServis\obj\Debug\ParkingServis.Forme.PM.resources
+C:\Users\user\Desktop\Parking Garaza\ParkingServis\bin\Debug\ParkingServis.exe.config
+C:\Users\user\Desktop\Parking Garaza\ParkingServis\bin\Debug\ParkingServis.exe
+C:\Users\user\Desktop\Parking Garaza\ParkingServis\bin\Debug\ParkingServis.pdb
+C:\Users\user\Desktop\Parking Garaza\ParkingServis\bin\Debug\Antlr3.Runtime.dll
+C:\Users\user\Desktop\Parking Garaza\ParkingServis\bin\Debug\FluentNHibernate.dll
+C:\Users\user\Desktop\Parking Garaza\ParkingServis\bin\Debug\Iesi.Collections.dll
+C:\Users\user\Desktop\Parking Garaza\ParkingServis\bin\Debug\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\user\Desktop\Parking Garaza\ParkingServis\bin\Debug\NHibernate.dll
+C:\Users\user\Desktop\Parking Garaza\ParkingServis\bin\Debug\Oracle.ManagedDataAccess.dll
+C:\Users\user\Desktop\Parking Garaza\ParkingServis\bin\Debug\Remotion.Linq.dll
+C:\Users\user\Desktop\Parking Garaza\ParkingServis\bin\Debug\Remotion.Linq.EagerFetching.dll
+C:\Users\user\Desktop\Parking Garaza\ParkingServis\bin\Debug\System.Buffers.dll
+C:\Users\user\Desktop\Parking Garaza\ParkingServis\bin\Debug\System.Diagnostics.DiagnosticSource.dll
+C:\Users\user\Desktop\Parking Garaza\ParkingServis\bin\Debug\System.Formats.Asn1.dll
+C:\Users\user\Desktop\Parking Garaza\ParkingServis\bin\Debug\System.Memory.dll
+C:\Users\user\Desktop\Parking Garaza\ParkingServis\bin\Debug\System.Numerics.Vectors.dll
+C:\Users\user\Desktop\Parking Garaza\ParkingServis\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+C:\Users\user\Desktop\Parking Garaza\ParkingServis\bin\Debug\System.Text.Encodings.Web.dll
+C:\Users\user\Desktop\Parking Garaza\ParkingServis\bin\Debug\System.Text.Json.dll
+C:\Users\user\Desktop\Parking Garaza\ParkingServis\bin\Debug\System.Threading.Tasks.Extensions.dll
+C:\Users\user\Desktop\Parking Garaza\ParkingServis\bin\Debug\System.ValueTuple.dll
+C:\Users\user\Desktop\Parking Garaza\ParkingServis\bin\Debug\Antlr3.Runtime.xml
+C:\Users\user\Desktop\Parking Garaza\ParkingServis\bin\Debug\FluentNHibernate.pdb
+C:\Users\user\Desktop\Parking Garaza\ParkingServis\bin\Debug\FluentNHibernate.xml
+C:\Users\user\Desktop\Parking Garaza\ParkingServis\bin\Debug\Iesi.Collections.xml
+C:\Users\user\Desktop\Parking Garaza\ParkingServis\bin\Debug\Microsoft.Bcl.AsyncInterfaces.xml
+C:\Users\user\Desktop\Parking Garaza\ParkingServis\bin\Debug\NHibernate.xml
+C:\Users\user\Desktop\Parking Garaza\ParkingServis\bin\Debug\Remotion.Linq.xml
+C:\Users\user\Desktop\Parking Garaza\ParkingServis\bin\Debug\Remotion.Linq.EagerFetching.xml
+C:\Users\user\Desktop\Parking Garaza\ParkingServis\bin\Debug\System.Buffers.xml
+C:\Users\user\Desktop\Parking Garaza\ParkingServis\bin\Debug\System.Diagnostics.DiagnosticSource.xml
+C:\Users\user\Desktop\Parking Garaza\ParkingServis\bin\Debug\System.Formats.Asn1.xml
+C:\Users\user\Desktop\Parking Garaza\ParkingServis\bin\Debug\System.Memory.xml
+C:\Users\user\Desktop\Parking Garaza\ParkingServis\bin\Debug\System.Numerics.Vectors.xml
+C:\Users\user\Desktop\Parking Garaza\ParkingServis\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+C:\Users\user\Desktop\Parking Garaza\ParkingServis\bin\Debug\System.Text.Encodings.Web.xml
+C:\Users\user\Desktop\Parking Garaza\ParkingServis\bin\Debug\System.Text.Json.xml
+C:\Users\user\Desktop\Parking Garaza\ParkingServis\bin\Debug\System.Threading.Tasks.Extensions.xml
+C:\Users\user\Desktop\Parking Garaza\ParkingServis\bin\Debug\System.ValueTuple.xml
+C:\Users\user\Desktop\Parking Garaza\ParkingServis\obj\Debug\ParkingServis.csproj.AssemblyReference.cache
+C:\Users\user\Desktop\Parking Garaza\ParkingServis\obj\Debug\ParkingServis.csproj.SuggestedBindingRedirects.cache
+C:\Users\user\Desktop\Parking Garaza\ParkingServis\obj\Debug\ParkingServis.Form1.resources
+C:\Users\user\Desktop\Parking Garaza\ParkingServis\obj\Debug\ParkingServis.Forme.AzurirajPretplatnuKartu.resources
+C:\Users\user\Desktop\Parking Garaza\ParkingServis\obj\Debug\ParkingServis.Forme.DodajPretplatnuKartu.resources
+C:\Users\user\Desktop\Parking Garaza\ParkingServis\obj\Debug\ParkingServis.Forme.IzaberiPM.resources
+C:\Users\user\Desktop\Parking Garaza\ParkingServis\obj\Debug\ParkingServis.Forme.Karte.resources
+C:\Users\user\Desktop\Parking Garaza\ParkingServis\obj\Debug\ParkingServis.Forme.KartePojedinacne.resources
+C:\Users\user\Desktop\Parking Garaza\ParkingServis\obj\Debug\ParkingServis.Forme.KartePretplatne.resources
+C:\Users\user\Desktop\Parking Garaza\ParkingServis\obj\Debug\ParkingServis.Forme.Operater.resources
+C:\Users\user\Desktop\Parking Garaza\ParkingServis\obj\Debug\ParkingServis.Forme.MainForma.resources
+C:\Users\user\Desktop\Parking Garaza\ParkingServis\obj\Debug\ParkingServis.Forme.PM.resources
+C:\Users\user\Desktop\Parking Garaza\ParkingServis\obj\Debug\ParkingServis.Forme.SpisakSvihParkingMestaForma.resources
+C:\Users\user\Desktop\Parking Garaza\ParkingServis\obj\Debug\ParkingServis.Properties.Resources.resources
+C:\Users\user\Desktop\Parking Garaza\ParkingServis\obj\Debug\ParkingServis.csproj.GenerateResource.cache
+C:\Users\user\Desktop\Parking Garaza\ParkingServis\obj\Debug\ParkingServis.csproj.CoreCompileInputs.cache
+C:\Users\user\Desktop\Parking Garaza\ParkingServis\obj\Debug\ParkingServis.csproj.CopyComplete
+C:\Users\user\Desktop\Parking Garaza\ParkingServis\obj\Debug\ParkingServis.exe
+C:\Users\user\Desktop\Parking Garaza\ParkingServis\obj\Debug\ParkingServis.pdb
+C:\Users\user\Desktop\SBP PROJEKAT II DEO\ParkingServis\obj\Debug\ParkingServis.Forme.IzaberiPM.resources
+C:\Users\user\Desktop\SBP PROJEKAT II DEO\ParkingServis\obj\Debug\ParkingServis.Forme.Operater.resources
+C:\Users\ludil\OneDrive\Desktop\ParkingServis_2\ParkingServis\bin\Debug\ParkingServis.exe.config
+C:\Users\ludil\OneDrive\Desktop\ParkingServis_2\ParkingServis\bin\Debug\ParkingServis.exe
+C:\Users\ludil\OneDrive\Desktop\ParkingServis_2\ParkingServis\bin\Debug\ParkingServis.pdb
+C:\Users\ludil\OneDrive\Desktop\ParkingServis_2\ParkingServis\bin\Debug\Antlr3.Runtime.dll
+C:\Users\ludil\OneDrive\Desktop\ParkingServis_2\ParkingServis\bin\Debug\FluentNHibernate.dll
+C:\Users\ludil\OneDrive\Desktop\ParkingServis_2\ParkingServis\bin\Debug\Iesi.Collections.dll
+C:\Users\ludil\OneDrive\Desktop\ParkingServis_2\ParkingServis\bin\Debug\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\ludil\OneDrive\Desktop\ParkingServis_2\ParkingServis\bin\Debug\NHibernate.dll
+C:\Users\ludil\OneDrive\Desktop\ParkingServis_2\ParkingServis\bin\Debug\Oracle.ManagedDataAccess.dll
+C:\Users\ludil\OneDrive\Desktop\ParkingServis_2\ParkingServis\bin\Debug\Remotion.Linq.dll
+C:\Users\ludil\OneDrive\Desktop\ParkingServis_2\ParkingServis\bin\Debug\Remotion.Linq.EagerFetching.dll
+C:\Users\ludil\OneDrive\Desktop\ParkingServis_2\ParkingServis\bin\Debug\System.Buffers.dll
+C:\Users\ludil\OneDrive\Desktop\ParkingServis_2\ParkingServis\bin\Debug\System.Diagnostics.DiagnosticSource.dll
+C:\Users\ludil\OneDrive\Desktop\ParkingServis_2\ParkingServis\bin\Debug\System.Formats.Asn1.dll
+C:\Users\ludil\OneDrive\Desktop\ParkingServis_2\ParkingServis\bin\Debug\System.Memory.dll
+C:\Users\ludil\OneDrive\Desktop\ParkingServis_2\ParkingServis\bin\Debug\System.Numerics.Vectors.dll
+C:\Users\ludil\OneDrive\Desktop\ParkingServis_2\ParkingServis\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+C:\Users\ludil\OneDrive\Desktop\ParkingServis_2\ParkingServis\bin\Debug\System.Text.Encodings.Web.dll
+C:\Users\ludil\OneDrive\Desktop\ParkingServis_2\ParkingServis\bin\Debug\System.Text.Json.dll
+C:\Users\ludil\OneDrive\Desktop\ParkingServis_2\ParkingServis\bin\Debug\System.Threading.Tasks.Extensions.dll
+C:\Users\ludil\OneDrive\Desktop\ParkingServis_2\ParkingServis\bin\Debug\System.ValueTuple.dll
+C:\Users\ludil\OneDrive\Desktop\ParkingServis_2\ParkingServis\bin\Debug\Antlr3.Runtime.xml
+C:\Users\ludil\OneDrive\Desktop\ParkingServis_2\ParkingServis\bin\Debug\FluentNHibernate.pdb
+C:\Users\ludil\OneDrive\Desktop\ParkingServis_2\ParkingServis\bin\Debug\FluentNHibernate.xml
+C:\Users\ludil\OneDrive\Desktop\ParkingServis_2\ParkingServis\bin\Debug\Iesi.Collections.xml
+C:\Users\ludil\OneDrive\Desktop\ParkingServis_2\ParkingServis\bin\Debug\Microsoft.Bcl.AsyncInterfaces.xml
+C:\Users\ludil\OneDrive\Desktop\ParkingServis_2\ParkingServis\bin\Debug\NHibernate.xml
+C:\Users\ludil\OneDrive\Desktop\ParkingServis_2\ParkingServis\bin\Debug\Remotion.Linq.xml
+C:\Users\ludil\OneDrive\Desktop\ParkingServis_2\ParkingServis\bin\Debug\Remotion.Linq.EagerFetching.xml
+C:\Users\ludil\OneDrive\Desktop\ParkingServis_2\ParkingServis\bin\Debug\System.Buffers.xml
+C:\Users\ludil\OneDrive\Desktop\ParkingServis_2\ParkingServis\bin\Debug\System.Diagnostics.DiagnosticSource.xml
+C:\Users\ludil\OneDrive\Desktop\ParkingServis_2\ParkingServis\bin\Debug\System.Formats.Asn1.xml
+C:\Users\ludil\OneDrive\Desktop\ParkingServis_2\ParkingServis\bin\Debug\System.Memory.xml
+C:\Users\ludil\OneDrive\Desktop\ParkingServis_2\ParkingServis\bin\Debug\System.Numerics.Vectors.xml
+C:\Users\ludil\OneDrive\Desktop\ParkingServis_2\ParkingServis\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+C:\Users\ludil\OneDrive\Desktop\ParkingServis_2\ParkingServis\bin\Debug\System.Text.Encodings.Web.xml
+C:\Users\ludil\OneDrive\Desktop\ParkingServis_2\ParkingServis\bin\Debug\System.Text.Json.xml
+C:\Users\ludil\OneDrive\Desktop\ParkingServis_2\ParkingServis\bin\Debug\System.Threading.Tasks.Extensions.xml
+C:\Users\ludil\OneDrive\Desktop\ParkingServis_2\ParkingServis\bin\Debug\System.ValueTuple.xml
+C:\Users\ludil\OneDrive\Desktop\ParkingServis_2\ParkingServis\obj\Debug\ParkingServis.csproj.AssemblyReference.cache
+C:\Users\ludil\OneDrive\Desktop\ParkingServis_2\ParkingServis\obj\Debug\ParkingServis.csproj.SuggestedBindingRedirects.cache
+C:\Users\ludil\OneDrive\Desktop\ParkingServis_2\ParkingServis\obj\Debug\ParkingServis.Form1.resources
+C:\Users\ludil\OneDrive\Desktop\ParkingServis_2\ParkingServis\obj\Debug\ParkingServis.Forme.AzurirajPojedinacnuKartu.resources
+C:\Users\ludil\OneDrive\Desktop\ParkingServis_2\ParkingServis\obj\Debug\ParkingServis.Forme.AzurirajPretplatnuKartu.resources
+C:\Users\ludil\OneDrive\Desktop\ParkingServis_2\ParkingServis\obj\Debug\ParkingServis.Forme.DodajPojedinacnuKartu.resources
+C:\Users\ludil\OneDrive\Desktop\ParkingServis_2\ParkingServis\obj\Debug\ParkingServis.Forme.DodajPretplatnuKartu.resources
+C:\Users\ludil\OneDrive\Desktop\ParkingServis_2\ParkingServis\obj\Debug\ParkingServis.Forme.IzaberiPM.resources
+C:\Users\ludil\OneDrive\Desktop\ParkingServis_2\ParkingServis\obj\Debug\ParkingServis.Forme.Karte.resources
+C:\Users\ludil\OneDrive\Desktop\ParkingServis_2\ParkingServis\obj\Debug\ParkingServis.Forme.KartePojedinacne.resources
+C:\Users\ludil\OneDrive\Desktop\ParkingServis_2\ParkingServis\obj\Debug\ParkingServis.Forme.KartePretplatne.resources
+C:\Users\ludil\OneDrive\Desktop\ParkingServis_2\ParkingServis\obj\Debug\ParkingServis.Forme.Operater.resources
+C:\Users\ludil\OneDrive\Desktop\ParkingServis_2\ParkingServis\obj\Debug\ParkingServis.Forme.MainForma.resources
+C:\Users\ludil\OneDrive\Desktop\ParkingServis_2\ParkingServis\obj\Debug\ParkingServis.Forme.PM.resources
+C:\Users\ludil\OneDrive\Desktop\ParkingServis_2\ParkingServis\obj\Debug\ParkingServis.Forme.SpisakSvihParkingMestaForma.resources
+C:\Users\ludil\OneDrive\Desktop\ParkingServis_2\ParkingServis\obj\Debug\ParkingServis.Properties.Resources.resources
+C:\Users\ludil\OneDrive\Desktop\ParkingServis_2\ParkingServis\obj\Debug\ParkingServis.csproj.GenerateResource.cache
+C:\Users\ludil\OneDrive\Desktop\ParkingServis_2\ParkingServis\obj\Debug\ParkingServis.csproj.CoreCompileInputs.cache
+C:\Users\ludil\OneDrive\Desktop\ParkingServis_2\ParkingServis\obj\Debug\ParkingServis.csproj.CopyComplete
+C:\Users\ludil\OneDrive\Desktop\ParkingServis_2\ParkingServis\obj\Debug\ParkingServis.exe
+C:\Users\ludil\OneDrive\Desktop\ParkingServis_2\ParkingServis\obj\Debug\ParkingServis.pdb
+C:\Users\ludil\OneDrive\Desktop\ParkingServis_2\ParkingServis\obj\Debug\ParkingServis.Forme.SpisakSvihVlasnikaForma.resources
+C:\Users\ludil\OneDrive\Desktop\ParkingServis_2\ParkingServis\obj\Debug\ParkingServis.Forme.Vozila.resources
+C:\Users\ludil\OneDrive\Desktop\ParkingServis_2\ParkingServis\obj\Debug\ParkingServis.Forme.AzurirajVlasnika.resources
+C:\Users\ludil\OneDrive\Desktop\ParkingServis_2\ParkingServis\obj\Debug\ParkingServis.Forme.DodajVlasnika.resources
+C:\Users\ludil\OneDrive\Desktop\ParkingServis_2\ParkingServis\obj\Debug\ParkingServis.Forme.SpisakSvihVozilaForma.resources
+C:\Users\user\Desktop\SBP PROJEKAT II DEO\ParkingServis\obj\Debug\ParkingServis.Forme.AzurirajPojedinacnuKartu.resources
+C:\Users\user\Desktop\SBP PROJEKAT II DEO\ParkingServis\obj\Debug\ParkingServis.Forme.AzurirajVlasnika.resources
+C:\Users\user\Desktop\SBP PROJEKAT II DEO\ParkingServis\obj\Debug\ParkingServis.Forme.DodajPojedinacnuKartu.resources
+C:\Users\user\Desktop\SBP PROJEKAT II DEO\ParkingServis\obj\Debug\ParkingServis.Forme.DodajVlasnika.resources
+C:\Users\user\Desktop\SBP PROJEKAT II DEO\ParkingServis\obj\Debug\ParkingServis.Forme.VozilaVlasnika.resources
+C:\Users\user\Desktop\SBP PROJEKAT II DEO\ParkingServis\obj\Debug\ParkingServis.Forme.ParkingMestoInfo.resources
+C:\Users\user\Desktop\SBP PROJEKAT II DEO\ParkingServis\obj\Debug\ParkingServis.Forme.SpisakSvihVlasnika.resources
+C:\Users\user\Desktop\SBP PROJEKAT II DEO\ParkingServis\obj\Debug\ParkingServis.Forme.SpisakSvihVozila.resources
+C:\Users\user\Desktop\SBP PROJEKAT II DEO\ParkingServis\obj\Debug\ParkingServis.Forme.SpisakSvihZaposlenih.resources
+C:\Users\user\Desktop\SBP PROJEKAT II DEO\ParkingServis\obj\Debug\ParkingServis.Forme.formParkingMesta.resources
+C:\Users\user\Desktop\SBP PROJEKAT II DEO\ParkingServis\obj\Debug\ParkingServis.Forme.DodajParkingMesto.resources
+C:\Users\user\Desktop\SBP PROJEKAT II DEO\ParkingServis\obj\Debug\ParkingServis.Forme.AzurirajParkingMesto.resources
+C:\Users\ludil\OneDrive\Desktop\ParkingServis_3\ParkingServis\bin\Debug\ParkingServis.exe.config
+C:\Users\ludil\OneDrive\Desktop\ParkingServis_3\ParkingServis\bin\Debug\ParkingServis.exe
+C:\Users\ludil\OneDrive\Desktop\ParkingServis_3\ParkingServis\bin\Debug\ParkingServis.pdb
+C:\Users\ludil\OneDrive\Desktop\ParkingServis_3\ParkingServis\bin\Debug\Antlr3.Runtime.dll
+C:\Users\ludil\OneDrive\Desktop\ParkingServis_3\ParkingServis\bin\Debug\FluentNHibernate.dll
+C:\Users\ludil\OneDrive\Desktop\ParkingServis_3\ParkingServis\bin\Debug\Iesi.Collections.dll
+C:\Users\ludil\OneDrive\Desktop\ParkingServis_3\ParkingServis\bin\Debug\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\ludil\OneDrive\Desktop\ParkingServis_3\ParkingServis\bin\Debug\NHibernate.dll
+C:\Users\ludil\OneDrive\Desktop\ParkingServis_3\ParkingServis\bin\Debug\Oracle.ManagedDataAccess.dll
+C:\Users\ludil\OneDrive\Desktop\ParkingServis_3\ParkingServis\bin\Debug\Remotion.Linq.dll
+C:\Users\ludil\OneDrive\Desktop\ParkingServis_3\ParkingServis\bin\Debug\Remotion.Linq.EagerFetching.dll
+C:\Users\ludil\OneDrive\Desktop\ParkingServis_3\ParkingServis\bin\Debug\System.Buffers.dll
+C:\Users\ludil\OneDrive\Desktop\ParkingServis_3\ParkingServis\bin\Debug\System.Diagnostics.DiagnosticSource.dll
+C:\Users\ludil\OneDrive\Desktop\ParkingServis_3\ParkingServis\bin\Debug\System.Formats.Asn1.dll
+C:\Users\ludil\OneDrive\Desktop\ParkingServis_3\ParkingServis\bin\Debug\System.Memory.dll
+C:\Users\ludil\OneDrive\Desktop\ParkingServis_3\ParkingServis\bin\Debug\System.Numerics.Vectors.dll
+C:\Users\ludil\OneDrive\Desktop\ParkingServis_3\ParkingServis\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+C:\Users\ludil\OneDrive\Desktop\ParkingServis_3\ParkingServis\bin\Debug\System.Text.Encodings.Web.dll
+C:\Users\ludil\OneDrive\Desktop\ParkingServis_3\ParkingServis\bin\Debug\System.Text.Json.dll
+C:\Users\ludil\OneDrive\Desktop\ParkingServis_3\ParkingServis\bin\Debug\System.Threading.Tasks.Extensions.dll
+C:\Users\ludil\OneDrive\Desktop\ParkingServis_3\ParkingServis\bin\Debug\System.ValueTuple.dll
+C:\Users\ludil\OneDrive\Desktop\ParkingServis_3\ParkingServis\bin\Debug\Antlr3.Runtime.xml
+C:\Users\ludil\OneDrive\Desktop\ParkingServis_3\ParkingServis\bin\Debug\FluentNHibernate.pdb
+C:\Users\ludil\OneDrive\Desktop\ParkingServis_3\ParkingServis\bin\Debug\FluentNHibernate.xml
+C:\Users\ludil\OneDrive\Desktop\ParkingServis_3\ParkingServis\bin\Debug\Iesi.Collections.xml
+C:\Users\ludil\OneDrive\Desktop\ParkingServis_3\ParkingServis\bin\Debug\Microsoft.Bcl.AsyncInterfaces.xml
+C:\Users\ludil\OneDrive\Desktop\ParkingServis_3\ParkingServis\bin\Debug\NHibernate.xml
+C:\Users\ludil\OneDrive\Desktop\ParkingServis_3\ParkingServis\bin\Debug\Remotion.Linq.xml
+C:\Users\ludil\OneDrive\Desktop\ParkingServis_3\ParkingServis\bin\Debug\Remotion.Linq.EagerFetching.xml
+C:\Users\ludil\OneDrive\Desktop\ParkingServis_3\ParkingServis\bin\Debug\System.Buffers.xml
+C:\Users\ludil\OneDrive\Desktop\ParkingServis_3\ParkingServis\bin\Debug\System.Diagnostics.DiagnosticSource.xml
+C:\Users\ludil\OneDrive\Desktop\ParkingServis_3\ParkingServis\bin\Debug\System.Formats.Asn1.xml
+C:\Users\ludil\OneDrive\Desktop\ParkingServis_3\ParkingServis\bin\Debug\System.Memory.xml
+C:\Users\ludil\OneDrive\Desktop\ParkingServis_3\ParkingServis\bin\Debug\System.Numerics.Vectors.xml
+C:\Users\ludil\OneDrive\Desktop\ParkingServis_3\ParkingServis\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+C:\Users\ludil\OneDrive\Desktop\ParkingServis_3\ParkingServis\bin\Debug\System.Text.Encodings.Web.xml
+C:\Users\ludil\OneDrive\Desktop\ParkingServis_3\ParkingServis\bin\Debug\System.Text.Json.xml
+C:\Users\ludil\OneDrive\Desktop\ParkingServis_3\ParkingServis\bin\Debug\System.Threading.Tasks.Extensions.xml
+C:\Users\ludil\OneDrive\Desktop\ParkingServis_3\ParkingServis\bin\Debug\System.ValueTuple.xml
+C:\Users\ludil\OneDrive\Desktop\ParkingServis_3\ParkingServis\obj\Debug\ParkingServis.csproj.AssemblyReference.cache
+C:\Users\ludil\OneDrive\Desktop\ParkingServis_3\ParkingServis\obj\Debug\ParkingServis.csproj.SuggestedBindingRedirects.cache
+C:\Users\ludil\OneDrive\Desktop\ParkingServis_3\ParkingServis\obj\Debug\ParkingServis.Form1.resources
+C:\Users\ludil\OneDrive\Desktop\ParkingServis_3\ParkingServis\obj\Debug\ParkingServis.Forme.AzurirajParkingMesto.resources
+C:\Users\ludil\OneDrive\Desktop\ParkingServis_3\ParkingServis\obj\Debug\ParkingServis.Forme.AzurirajPojedinacnuKartu.resources
+C:\Users\ludil\OneDrive\Desktop\ParkingServis_3\ParkingServis\obj\Debug\ParkingServis.Forme.AzurirajPretplatnuKartu.resources
+C:\Users\ludil\OneDrive\Desktop\ParkingServis_3\ParkingServis\obj\Debug\ParkingServis.Forme.AzurirajVlasnika.resources
+C:\Users\ludil\OneDrive\Desktop\ParkingServis_3\ParkingServis\obj\Debug\ParkingServis.Forme.DodajParkingMesto.resources
+C:\Users\ludil\OneDrive\Desktop\ParkingServis_3\ParkingServis\obj\Debug\ParkingServis.Forme.DodajPojedinacnuKartu.resources
+C:\Users\ludil\OneDrive\Desktop\ParkingServis_3\ParkingServis\obj\Debug\ParkingServis.Forme.DodajPretplatnuKartu.resources
+C:\Users\ludil\OneDrive\Desktop\ParkingServis_3\ParkingServis\obj\Debug\ParkingServis.Forme.DodajVlasnika.resources
+C:\Users\ludil\OneDrive\Desktop\ParkingServis_3\ParkingServis\obj\Debug\ParkingServis.Forme.IzaberiPM.resources
+C:\Users\ludil\OneDrive\Desktop\ParkingServis_3\ParkingServis\obj\Debug\ParkingServis.Forme.Karte.resources
+C:\Users\ludil\OneDrive\Desktop\ParkingServis_3\ParkingServis\obj\Debug\ParkingServis.Forme.KartePojedinacne.resources
+C:\Users\ludil\OneDrive\Desktop\ParkingServis_3\ParkingServis\obj\Debug\ParkingServis.Forme.KartePretplatne.resources
+C:\Users\ludil\OneDrive\Desktop\ParkingServis_3\ParkingServis\obj\Debug\ParkingServis.Forme.Operater.resources
+C:\Users\ludil\OneDrive\Desktop\ParkingServis_3\ParkingServis\obj\Debug\ParkingServis.Forme.MainForma.resources
+C:\Users\ludil\OneDrive\Desktop\ParkingServis_3\ParkingServis\obj\Debug\ParkingServis.Forme.ParkingMestoInfo.resources
+C:\Users\ludil\OneDrive\Desktop\ParkingServis_3\ParkingServis\obj\Debug\ParkingServis.Forme.formParkingMesta.resources
+C:\Users\ludil\OneDrive\Desktop\ParkingServis_3\ParkingServis\obj\Debug\ParkingServis.Forme.SpisakSvihVlasnika.resources
+C:\Users\ludil\OneDrive\Desktop\ParkingServis_3\ParkingServis\obj\Debug\ParkingServis.Forme.SpisakSvihVozila.resources
+C:\Users\ludil\OneDrive\Desktop\ParkingServis_3\ParkingServis\obj\Debug\ParkingServis.Forme.SpisakSvihZaposlenih.resources
+C:\Users\ludil\OneDrive\Desktop\ParkingServis_3\ParkingServis\obj\Debug\ParkingServis.Forme.VozilaVlasnika.resources
+C:\Users\ludil\OneDrive\Desktop\ParkingServis_3\ParkingServis\obj\Debug\ParkingServis.Properties.Resources.resources
+C:\Users\ludil\OneDrive\Desktop\ParkingServis_3\ParkingServis\obj\Debug\ParkingServis.csproj.GenerateResource.cache
+C:\Users\ludil\OneDrive\Desktop\ParkingServis_3\ParkingServis\obj\Debug\ParkingServis.csproj.CoreCompileInputs.cache
+C:\Users\ludil\OneDrive\Desktop\ParkingServis_3\ParkingServis\obj\Debug\ParkingServis.csproj.CopyComplete
+C:\Users\ludil\OneDrive\Desktop\ParkingServis_3\ParkingServis\obj\Debug\ParkingServis.exe
+C:\Users\ludil\OneDrive\Desktop\ParkingServis_3\ParkingServis\obj\Debug\ParkingServis.pdb
+C:\Users\ludil\OneDrive\Desktop\ParkingServis_3\ParkingServis\obj\Debug\ParkingServis.Forme.AzurirajVozilo.resources
+C:\Users\ludil\OneDrive\Desktop\ParkingServis_3\ParkingServis\obj\Debug\ParkingServis.Forme.DodajVozilo.resources
+C:\Users\user\Desktop\SBP PROJEKAT II DEO\ParkingServis\obj\Debug\ParkingServis.Forme.AzurirajVozilo.resources
+C:\Users\user\Desktop\SBP PROJEKAT II DEO\ParkingServis\obj\Debug\ParkingServis.Forme.DodajVozilo.resources
+C:\Users\user\Desktop\SBP PROJEKAT II DEO\ParkingServis\obj\Debug\ParkingServis.Forme.DodajOperatera.resources
+C:\Users\user\Desktop\SBP PROJEKAT II DEO\ParkingServis\obj\Debug\ParkingServis.Forme.AzurirajOperatera.resources
+C:\Users\EliteBook 840 G8\Desktop\ParkingServis\bin\Debug\ParkingServis.exe.config
+C:\Users\EliteBook 840 G8\Desktop\ParkingServis\bin\Debug\ParkingServis.exe
+C:\Users\EliteBook 840 G8\Desktop\ParkingServis\bin\Debug\ParkingServis.pdb
+C:\Users\EliteBook 840 G8\Desktop\ParkingServis\bin\Debug\Antlr3.Runtime.dll
+C:\Users\EliteBook 840 G8\Desktop\ParkingServis\bin\Debug\FluentNHibernate.dll
+C:\Users\EliteBook 840 G8\Desktop\ParkingServis\bin\Debug\Iesi.Collections.dll
+C:\Users\EliteBook 840 G8\Desktop\ParkingServis\bin\Debug\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\EliteBook 840 G8\Desktop\ParkingServis\bin\Debug\NHibernate.dll
+C:\Users\EliteBook 840 G8\Desktop\ParkingServis\bin\Debug\Oracle.ManagedDataAccess.dll
+C:\Users\EliteBook 840 G8\Desktop\ParkingServis\bin\Debug\Remotion.Linq.dll
+C:\Users\EliteBook 840 G8\Desktop\ParkingServis\bin\Debug\Remotion.Linq.EagerFetching.dll
+C:\Users\EliteBook 840 G8\Desktop\ParkingServis\bin\Debug\System.Buffers.dll
+C:\Users\EliteBook 840 G8\Desktop\ParkingServis\bin\Debug\System.Diagnostics.DiagnosticSource.dll
+C:\Users\EliteBook 840 G8\Desktop\ParkingServis\bin\Debug\System.Formats.Asn1.dll
+C:\Users\EliteBook 840 G8\Desktop\ParkingServis\bin\Debug\System.Memory.dll
+C:\Users\EliteBook 840 G8\Desktop\ParkingServis\bin\Debug\System.Numerics.Vectors.dll
+C:\Users\EliteBook 840 G8\Desktop\ParkingServis\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+C:\Users\EliteBook 840 G8\Desktop\ParkingServis\bin\Debug\System.Text.Encodings.Web.dll
+C:\Users\EliteBook 840 G8\Desktop\ParkingServis\bin\Debug\System.Text.Json.dll
+C:\Users\EliteBook 840 G8\Desktop\ParkingServis\bin\Debug\System.Threading.Tasks.Extensions.dll
+C:\Users\EliteBook 840 G8\Desktop\ParkingServis\bin\Debug\System.ValueTuple.dll
+C:\Users\EliteBook 840 G8\Desktop\ParkingServis\bin\Debug\Antlr3.Runtime.xml
+C:\Users\EliteBook 840 G8\Desktop\ParkingServis\bin\Debug\FluentNHibernate.pdb
+C:\Users\EliteBook 840 G8\Desktop\ParkingServis\bin\Debug\FluentNHibernate.xml
+C:\Users\EliteBook 840 G8\Desktop\ParkingServis\bin\Debug\Iesi.Collections.xml
+C:\Users\EliteBook 840 G8\Desktop\ParkingServis\bin\Debug\Microsoft.Bcl.AsyncInterfaces.xml
+C:\Users\EliteBook 840 G8\Desktop\ParkingServis\bin\Debug\NHibernate.xml
+C:\Users\EliteBook 840 G8\Desktop\ParkingServis\bin\Debug\Remotion.Linq.xml
+C:\Users\EliteBook 840 G8\Desktop\ParkingServis\bin\Debug\Remotion.Linq.EagerFetching.xml
+C:\Users\EliteBook 840 G8\Desktop\ParkingServis\bin\Debug\System.Buffers.xml
+C:\Users\EliteBook 840 G8\Desktop\ParkingServis\bin\Debug\System.Diagnostics.DiagnosticSource.xml
+C:\Users\EliteBook 840 G8\Desktop\ParkingServis\bin\Debug\System.Formats.Asn1.xml
+C:\Users\EliteBook 840 G8\Desktop\ParkingServis\bin\Debug\System.Memory.xml
+C:\Users\EliteBook 840 G8\Desktop\ParkingServis\bin\Debug\System.Numerics.Vectors.xml
+C:\Users\EliteBook 840 G8\Desktop\ParkingServis\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+C:\Users\EliteBook 840 G8\Desktop\ParkingServis\bin\Debug\System.Text.Encodings.Web.xml
+C:\Users\EliteBook 840 G8\Desktop\ParkingServis\bin\Debug\System.Text.Json.xml
+C:\Users\EliteBook 840 G8\Desktop\ParkingServis\bin\Debug\System.Threading.Tasks.Extensions.xml
+C:\Users\EliteBook 840 G8\Desktop\ParkingServis\bin\Debug\System.ValueTuple.xml
+C:\Users\EliteBook 840 G8\Desktop\ParkingServis\obj\Debug\ParkingServis.csproj.AssemblyReference.cache
+C:\Users\EliteBook 840 G8\Desktop\ParkingServis\obj\Debug\ParkingServis.Form1.resources
+C:\Users\EliteBook 840 G8\Desktop\ParkingServis\obj\Debug\ParkingServis.Forme.AzurirajOperatera.resources
+C:\Users\EliteBook 840 G8\Desktop\ParkingServis\obj\Debug\ParkingServis.Forme.AzurirajParkingMesto.resources
+C:\Users\EliteBook 840 G8\Desktop\ParkingServis\obj\Debug\ParkingServis.Forme.AzurirajPojedinacnuKartu.resources
+C:\Users\EliteBook 840 G8\Desktop\ParkingServis\obj\Debug\ParkingServis.Forme.AzurirajPretplatnuKartu.resources
+C:\Users\EliteBook 840 G8\Desktop\ParkingServis\obj\Debug\ParkingServis.Forme.AzurirajVlasnika.resources
+C:\Users\EliteBook 840 G8\Desktop\ParkingServis\obj\Debug\ParkingServis.Forme.AzurirajVozilo.resources
+C:\Users\EliteBook 840 G8\Desktop\ParkingServis\obj\Debug\ParkingServis.Forme.DodajOperatera.resources
+C:\Users\EliteBook 840 G8\Desktop\ParkingServis\obj\Debug\ParkingServis.Forme.DodajParkingMesto.resources
+C:\Users\EliteBook 840 G8\Desktop\ParkingServis\obj\Debug\ParkingServis.Forme.DodajPojedinacnuKartu.resources
+C:\Users\EliteBook 840 G8\Desktop\ParkingServis\obj\Debug\ParkingServis.Forme.DodajPretplatnuKartu.resources
+C:\Users\EliteBook 840 G8\Desktop\ParkingServis\obj\Debug\ParkingServis.Forme.DodajVlasnika.resources
+C:\Users\EliteBook 840 G8\Desktop\ParkingServis\obj\Debug\ParkingServis.Forme.DodajVozilo.resources
+C:\Users\EliteBook 840 G8\Desktop\ParkingServis\obj\Debug\ParkingServis.Forme.IzaberiPM.resources
+C:\Users\EliteBook 840 G8\Desktop\ParkingServis\obj\Debug\ParkingServis.Forme.Karte.resources
+C:\Users\EliteBook 840 G8\Desktop\ParkingServis\obj\Debug\ParkingServis.Forme.KartePojedinacne.resources
+C:\Users\EliteBook 840 G8\Desktop\ParkingServis\obj\Debug\ParkingServis.Forme.KartePretplatne.resources
+C:\Users\EliteBook 840 G8\Desktop\ParkingServis\obj\Debug\ParkingServis.Forme.Operater.resources
+C:\Users\EliteBook 840 G8\Desktop\ParkingServis\obj\Debug\ParkingServis.Forme.MainForma.resources
+C:\Users\EliteBook 840 G8\Desktop\ParkingServis\obj\Debug\ParkingServis.Forme.ParkingMestoInfo.resources
+C:\Users\EliteBook 840 G8\Desktop\ParkingServis\obj\Debug\ParkingServis.Forme.formParkingMesta.resources
+C:\Users\EliteBook 840 G8\Desktop\ParkingServis\obj\Debug\ParkingServis.Forme.SpisakSvihVlasnika.resources
+C:\Users\EliteBook 840 G8\Desktop\ParkingServis\obj\Debug\ParkingServis.Forme.SpisakSvihVozila.resources
+C:\Users\EliteBook 840 G8\Desktop\ParkingServis\obj\Debug\ParkingServis.Forme.SpisakSvihZaposlenih.resources
+C:\Users\EliteBook 840 G8\Desktop\ParkingServis\obj\Debug\ParkingServis.Forme.VozilaVlasnika.resources
+C:\Users\EliteBook 840 G8\Desktop\ParkingServis\obj\Debug\ParkingServis.Properties.Resources.resources
+C:\Users\EliteBook 840 G8\Desktop\ParkingServis\obj\Debug\ParkingServis.csproj.GenerateResource.cache
+C:\Users\EliteBook 840 G8\Desktop\ParkingServis\obj\Debug\ParkingServis.csproj.CoreCompileInputs.cache
+C:\Users\EliteBook 840 G8\Desktop\ParkingServis\obj\Debug\ParkingS.E38248E4.Up2Date
+C:\Users\EliteBook 840 G8\Desktop\ParkingServis\obj\Debug\ParkingServis.exe
+C:\Users\EliteBook 840 G8\Desktop\ParkingServis\obj\Debug\ParkingServis.pdb
+C:\Users\user\Desktop\Sa Laptopa\ParkingServis\bin\Debug\ParkingServis.exe.config
+C:\Users\user\Desktop\Sa Laptopa\ParkingServis\bin\Debug\ParkingServis.exe
+C:\Users\user\Desktop\Sa Laptopa\ParkingServis\bin\Debug\ParkingServis.pdb
+C:\Users\user\Desktop\Sa Laptopa\ParkingServis\bin\Debug\Antlr3.Runtime.dll
+C:\Users\user\Desktop\Sa Laptopa\ParkingServis\bin\Debug\FluentNHibernate.dll
+C:\Users\user\Desktop\Sa Laptopa\ParkingServis\bin\Debug\Iesi.Collections.dll
+C:\Users\user\Desktop\Sa Laptopa\ParkingServis\bin\Debug\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\user\Desktop\Sa Laptopa\ParkingServis\bin\Debug\NHibernate.dll
+C:\Users\user\Desktop\Sa Laptopa\ParkingServis\bin\Debug\Oracle.ManagedDataAccess.dll
+C:\Users\user\Desktop\Sa Laptopa\ParkingServis\bin\Debug\Remotion.Linq.dll
+C:\Users\user\Desktop\Sa Laptopa\ParkingServis\bin\Debug\Remotion.Linq.EagerFetching.dll
+C:\Users\user\Desktop\Sa Laptopa\ParkingServis\bin\Debug\System.Buffers.dll
+C:\Users\user\Desktop\Sa Laptopa\ParkingServis\bin\Debug\System.Diagnostics.DiagnosticSource.dll
+C:\Users\user\Desktop\Sa Laptopa\ParkingServis\bin\Debug\System.Formats.Asn1.dll
+C:\Users\user\Desktop\Sa Laptopa\ParkingServis\bin\Debug\System.Memory.dll
+C:\Users\user\Desktop\Sa Laptopa\ParkingServis\bin\Debug\System.Numerics.Vectors.dll
+C:\Users\user\Desktop\Sa Laptopa\ParkingServis\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+C:\Users\user\Desktop\Sa Laptopa\ParkingServis\bin\Debug\System.Text.Encodings.Web.dll
+C:\Users\user\Desktop\Sa Laptopa\ParkingServis\bin\Debug\System.Text.Json.dll
+C:\Users\user\Desktop\Sa Laptopa\ParkingServis\bin\Debug\System.Threading.Tasks.Extensions.dll
+C:\Users\user\Desktop\Sa Laptopa\ParkingServis\bin\Debug\System.ValueTuple.dll
+C:\Users\user\Desktop\Sa Laptopa\ParkingServis\bin\Debug\Antlr3.Runtime.xml
+C:\Users\user\Desktop\Sa Laptopa\ParkingServis\bin\Debug\FluentNHibernate.pdb
+C:\Users\user\Desktop\Sa Laptopa\ParkingServis\bin\Debug\FluentNHibernate.xml
+C:\Users\user\Desktop\Sa Laptopa\ParkingServis\bin\Debug\Iesi.Collections.xml
+C:\Users\user\Desktop\Sa Laptopa\ParkingServis\bin\Debug\Microsoft.Bcl.AsyncInterfaces.xml
+C:\Users\user\Desktop\Sa Laptopa\ParkingServis\bin\Debug\NHibernate.xml
+C:\Users\user\Desktop\Sa Laptopa\ParkingServis\bin\Debug\Remotion.Linq.xml
+C:\Users\user\Desktop\Sa Laptopa\ParkingServis\bin\Debug\Remotion.Linq.EagerFetching.xml
+C:\Users\user\Desktop\Sa Laptopa\ParkingServis\bin\Debug\System.Buffers.xml
+C:\Users\user\Desktop\Sa Laptopa\ParkingServis\bin\Debug\System.Diagnostics.DiagnosticSource.xml
+C:\Users\user\Desktop\Sa Laptopa\ParkingServis\bin\Debug\System.Formats.Asn1.xml
+C:\Users\user\Desktop\Sa Laptopa\ParkingServis\bin\Debug\System.Memory.xml
+C:\Users\user\Desktop\Sa Laptopa\ParkingServis\bin\Debug\System.Numerics.Vectors.xml
+C:\Users\user\Desktop\Sa Laptopa\ParkingServis\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+C:\Users\user\Desktop\Sa Laptopa\ParkingServis\bin\Debug\System.Text.Encodings.Web.xml
+C:\Users\user\Desktop\Sa Laptopa\ParkingServis\bin\Debug\System.Text.Json.xml
+C:\Users\user\Desktop\Sa Laptopa\ParkingServis\bin\Debug\System.Threading.Tasks.Extensions.xml
+C:\Users\user\Desktop\Sa Laptopa\ParkingServis\bin\Debug\System.ValueTuple.xml
+C:\Users\user\Desktop\Sa Laptopa\ParkingServis\obj\Debug\ParkingServis.csproj.AssemblyReference.cache
+C:\Users\user\Desktop\Sa Laptopa\ParkingServis\obj\Debug\ParkingServis.csproj.SuggestedBindingRedirects.cache
+C:\Users\user\Desktop\Sa Laptopa\ParkingServis\obj\Debug\ParkingServis.Form1.resources
+C:\Users\user\Desktop\Sa Laptopa\ParkingServis\obj\Debug\ParkingServis.Forme.AzurirajOperatera.resources
+C:\Users\user\Desktop\Sa Laptopa\ParkingServis\obj\Debug\ParkingServis.Forme.AzurirajParkingMesto.resources
+C:\Users\user\Desktop\Sa Laptopa\ParkingServis\obj\Debug\ParkingServis.Forme.AzurirajPojedinacnuKartu.resources
+C:\Users\user\Desktop\Sa Laptopa\ParkingServis\obj\Debug\ParkingServis.Forme.AzurirajPretplatnuKartu.resources
+C:\Users\user\Desktop\Sa Laptopa\ParkingServis\obj\Debug\ParkingServis.Forme.AzurirajVlasnika.resources
+C:\Users\user\Desktop\Sa Laptopa\ParkingServis\obj\Debug\ParkingServis.Forme.AzurirajVozilo.resources
+C:\Users\user\Desktop\Sa Laptopa\ParkingServis\obj\Debug\ParkingServis.Forme.DodajOperatera.resources
+C:\Users\user\Desktop\Sa Laptopa\ParkingServis\obj\Debug\ParkingServis.Forme.DodajParkingMesto.resources
+C:\Users\user\Desktop\Sa Laptopa\ParkingServis\obj\Debug\ParkingServis.Forme.DodajPojedinacnuKartu.resources
+C:\Users\user\Desktop\Sa Laptopa\ParkingServis\obj\Debug\ParkingServis.Forme.DodajPretplatnuKartu.resources
+C:\Users\user\Desktop\Sa Laptopa\ParkingServis\obj\Debug\ParkingServis.Forme.DodajVlasnika.resources
+C:\Users\user\Desktop\Sa Laptopa\ParkingServis\obj\Debug\ParkingServis.Forme.DodajVozilo.resources
+C:\Users\user\Desktop\Sa Laptopa\ParkingServis\obj\Debug\ParkingServis.Forme.IzaberiPM.resources
+C:\Users\user\Desktop\Sa Laptopa\ParkingServis\obj\Debug\ParkingServis.Forme.Karte.resources
+C:\Users\user\Desktop\Sa Laptopa\ParkingServis\obj\Debug\ParkingServis.Forme.KartePojedinacne.resources
+C:\Users\user\Desktop\Sa Laptopa\ParkingServis\obj\Debug\ParkingServis.Forme.KartePretplatne.resources
+C:\Users\user\Desktop\Sa Laptopa\ParkingServis\obj\Debug\ParkingServis.Forme.Operater.resources
+C:\Users\user\Desktop\Sa Laptopa\ParkingServis\obj\Debug\ParkingServis.Forme.MainForma.resources
+C:\Users\user\Desktop\Sa Laptopa\ParkingServis\obj\Debug\ParkingServis.Forme.ParkingMestoInfo.resources
+C:\Users\user\Desktop\Sa Laptopa\ParkingServis\obj\Debug\ParkingServis.Forme.formParkingMesta.resources
+C:\Users\user\Desktop\Sa Laptopa\ParkingServis\obj\Debug\ParkingServis.Forme.SpisakSvihVlasnika.resources
+C:\Users\user\Desktop\Sa Laptopa\ParkingServis\obj\Debug\ParkingServis.Forme.SpisakSvihVozila.resources
+C:\Users\user\Desktop\Sa Laptopa\ParkingServis\obj\Debug\ParkingServis.Forme.SpisakSvihZaposlenih.resources
+C:\Users\user\Desktop\Sa Laptopa\ParkingServis\obj\Debug\ParkingServis.Forme.VozilaVlasnika.resources
+C:\Users\user\Desktop\Sa Laptopa\ParkingServis\obj\Debug\ParkingServis.Properties.Resources.resources
+C:\Users\user\Desktop\Sa Laptopa\ParkingServis\obj\Debug\ParkingServis.csproj.GenerateResource.cache
+C:\Users\user\Desktop\Sa Laptopa\ParkingServis\obj\Debug\ParkingServis.csproj.CoreCompileInputs.cache
+C:\Users\user\Desktop\Sa Laptopa\ParkingServis\obj\Debug\ParkingServis.csproj.CopyComplete
+C:\Users\user\Desktop\Sa Laptopa\ParkingServis\obj\Debug\ParkingServis.exe
+C:\Users\user\Desktop\Sa Laptopa\ParkingServis\obj\Debug\ParkingServis.pdb
+C:\Users\user\Desktop\Sa Laptopa\ParkingServis\obj\Debug\ParkingServis.Forme.formSpisakKontrolora.resources
+C:\Users\user\Desktop\Sa Laptopa\ParkingServis\obj\Debug\ParkingServis.Forme.KontrolorOperateri.resources
+C:\Users\EliteBook 840 G8\Desktop\ParkingServis\obj\Debug\ParkingServis.Forme.KontrolorOperateri.resources
+C:\Users\EliteBook 840 G8\Desktop\ParkingServis\obj\Debug\ParkingServis.Forme.formSpisakKontrolora.resources
+C:\Users\EliteBook 840 G8\Desktop\ParkingServis\obj\Debug\ParkingServis.Forme.formSpisakSmena.resources
+C:\Users\EliteBook 840 G8\Desktop\ParkingServis\obj\Debug\ParkingServis.Forme.DodajSmenu.resources
+C:\Users\EliteBook 840 G8\Desktop\ParkingServis\obj\Debug\ParkingServis.Forme.AzurirajSmenu.resources
+C:\Users\EliteBook 840 G8\Desktop\ParkingServis\obj\Debug\ParkingServis.Forme.RadniOdnosZaposli.resources
+C:\Users\EliteBook 840 G8\Desktop\ParkingServis\obj\Debug\ParkingServis.RadniOdnosOtpusti.resources
+C:\Users\ludil\OneDrive\Desktop\ParkingServis (2)\ParkingServis\bin\Debug\ParkingServis.exe.config
+C:\Users\ludil\OneDrive\Desktop\ParkingServis (2)\ParkingServis\bin\Debug\ParkingServis.exe
+C:\Users\ludil\OneDrive\Desktop\ParkingServis (2)\ParkingServis\bin\Debug\ParkingServis.pdb
+C:\Users\ludil\OneDrive\Desktop\ParkingServis (2)\ParkingServis\bin\Debug\Antlr3.Runtime.dll
+C:\Users\ludil\OneDrive\Desktop\ParkingServis (2)\ParkingServis\bin\Debug\FluentNHibernate.dll
+C:\Users\ludil\OneDrive\Desktop\ParkingServis (2)\ParkingServis\bin\Debug\Iesi.Collections.dll
+C:\Users\ludil\OneDrive\Desktop\ParkingServis (2)\ParkingServis\bin\Debug\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\ludil\OneDrive\Desktop\ParkingServis (2)\ParkingServis\bin\Debug\NHibernate.dll
+C:\Users\ludil\OneDrive\Desktop\ParkingServis (2)\ParkingServis\bin\Debug\Oracle.ManagedDataAccess.dll
+C:\Users\ludil\OneDrive\Desktop\ParkingServis (2)\ParkingServis\bin\Debug\Remotion.Linq.dll
+C:\Users\ludil\OneDrive\Desktop\ParkingServis (2)\ParkingServis\bin\Debug\Remotion.Linq.EagerFetching.dll
+C:\Users\ludil\OneDrive\Desktop\ParkingServis (2)\ParkingServis\bin\Debug\System.Buffers.dll
+C:\Users\ludil\OneDrive\Desktop\ParkingServis (2)\ParkingServis\bin\Debug\System.Diagnostics.DiagnosticSource.dll
+C:\Users\ludil\OneDrive\Desktop\ParkingServis (2)\ParkingServis\bin\Debug\System.Formats.Asn1.dll
+C:\Users\ludil\OneDrive\Desktop\ParkingServis (2)\ParkingServis\bin\Debug\System.Memory.dll
+C:\Users\ludil\OneDrive\Desktop\ParkingServis (2)\ParkingServis\bin\Debug\System.Numerics.Vectors.dll
+C:\Users\ludil\OneDrive\Desktop\ParkingServis (2)\ParkingServis\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+C:\Users\ludil\OneDrive\Desktop\ParkingServis (2)\ParkingServis\bin\Debug\System.Text.Encodings.Web.dll
+C:\Users\ludil\OneDrive\Desktop\ParkingServis (2)\ParkingServis\bin\Debug\System.Text.Json.dll
+C:\Users\ludil\OneDrive\Desktop\ParkingServis (2)\ParkingServis\bin\Debug\System.Threading.Tasks.Extensions.dll
+C:\Users\ludil\OneDrive\Desktop\ParkingServis (2)\ParkingServis\bin\Debug\System.ValueTuple.dll
+C:\Users\ludil\OneDrive\Desktop\ParkingServis (2)\ParkingServis\bin\Debug\Antlr3.Runtime.xml
+C:\Users\ludil\OneDrive\Desktop\ParkingServis (2)\ParkingServis\bin\Debug\FluentNHibernate.pdb
+C:\Users\ludil\OneDrive\Desktop\ParkingServis (2)\ParkingServis\bin\Debug\FluentNHibernate.xml
+C:\Users\ludil\OneDrive\Desktop\ParkingServis (2)\ParkingServis\bin\Debug\Iesi.Collections.xml
+C:\Users\ludil\OneDrive\Desktop\ParkingServis (2)\ParkingServis\bin\Debug\Microsoft.Bcl.AsyncInterfaces.xml
+C:\Users\ludil\OneDrive\Desktop\ParkingServis (2)\ParkingServis\bin\Debug\NHibernate.xml
+C:\Users\ludil\OneDrive\Desktop\ParkingServis (2)\ParkingServis\bin\Debug\Remotion.Linq.xml
+C:\Users\ludil\OneDrive\Desktop\ParkingServis (2)\ParkingServis\bin\Debug\Remotion.Linq.EagerFetching.xml
+C:\Users\ludil\OneDrive\Desktop\ParkingServis (2)\ParkingServis\bin\Debug\System.Buffers.xml
+C:\Users\ludil\OneDrive\Desktop\ParkingServis (2)\ParkingServis\bin\Debug\System.Diagnostics.DiagnosticSource.xml
+C:\Users\ludil\OneDrive\Desktop\ParkingServis (2)\ParkingServis\bin\Debug\System.Formats.Asn1.xml
+C:\Users\ludil\OneDrive\Desktop\ParkingServis (2)\ParkingServis\bin\Debug\System.Memory.xml
+C:\Users\ludil\OneDrive\Desktop\ParkingServis (2)\ParkingServis\bin\Debug\System.Numerics.Vectors.xml
+C:\Users\ludil\OneDrive\Desktop\ParkingServis (2)\ParkingServis\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+C:\Users\ludil\OneDrive\Desktop\ParkingServis (2)\ParkingServis\bin\Debug\System.Text.Encodings.Web.xml
+C:\Users\ludil\OneDrive\Desktop\ParkingServis (2)\ParkingServis\bin\Debug\System.Text.Json.xml
+C:\Users\ludil\OneDrive\Desktop\ParkingServis (2)\ParkingServis\bin\Debug\System.Threading.Tasks.Extensions.xml
+C:\Users\ludil\OneDrive\Desktop\ParkingServis (2)\ParkingServis\bin\Debug\System.ValueTuple.xml
+C:\Users\ludil\OneDrive\Desktop\ParkingServis (2)\ParkingServis\obj\Debug\ParkingServis.csproj.AssemblyReference.cache
+C:\Users\ludil\OneDrive\Desktop\ParkingServis (2)\ParkingServis\obj\Debug\ParkingServis.csproj.SuggestedBindingRedirects.cache
+C:\Users\ludil\OneDrive\Desktop\ParkingServis (2)\ParkingServis\obj\Debug\ParkingServis.Form1.resources
+C:\Users\ludil\OneDrive\Desktop\ParkingServis (2)\ParkingServis\obj\Debug\ParkingServis.Forme.AzurirajOperatera.resources
+C:\Users\ludil\OneDrive\Desktop\ParkingServis (2)\ParkingServis\obj\Debug\ParkingServis.Forme.AzurirajParkingMesto.resources
+C:\Users\ludil\OneDrive\Desktop\ParkingServis (2)\ParkingServis\obj\Debug\ParkingServis.Forme.AzurirajPojedinacnuKartu.resources
+C:\Users\ludil\OneDrive\Desktop\ParkingServis (2)\ParkingServis\obj\Debug\ParkingServis.Forme.AzurirajPretplatnuKartu.resources
+C:\Users\ludil\OneDrive\Desktop\ParkingServis (2)\ParkingServis\obj\Debug\ParkingServis.Forme.AzurirajSmenu.resources
+C:\Users\ludil\OneDrive\Desktop\ParkingServis (2)\ParkingServis\obj\Debug\ParkingServis.Forme.AzurirajVlasnika.resources
+C:\Users\ludil\OneDrive\Desktop\ParkingServis (2)\ParkingServis\obj\Debug\ParkingServis.Forme.AzurirajVozilo.resources
+C:\Users\ludil\OneDrive\Desktop\ParkingServis (2)\ParkingServis\obj\Debug\ParkingServis.Forme.DodajOperatera.resources
+C:\Users\ludil\OneDrive\Desktop\ParkingServis (2)\ParkingServis\obj\Debug\ParkingServis.Forme.DodajParkingMesto.resources
+C:\Users\ludil\OneDrive\Desktop\ParkingServis (2)\ParkingServis\obj\Debug\ParkingServis.Forme.DodajPojedinacnuKartu.resources
+C:\Users\ludil\OneDrive\Desktop\ParkingServis (2)\ParkingServis\obj\Debug\ParkingServis.Forme.DodajPretplatnuKartu.resources
+C:\Users\ludil\OneDrive\Desktop\ParkingServis (2)\ParkingServis\obj\Debug\ParkingServis.Forme.DodajSmenu.resources
+C:\Users\ludil\OneDrive\Desktop\ParkingServis (2)\ParkingServis\obj\Debug\ParkingServis.Forme.DodajVlasnika.resources
+C:\Users\ludil\OneDrive\Desktop\ParkingServis (2)\ParkingServis\obj\Debug\ParkingServis.Forme.DodajVozilo.resources
+C:\Users\ludil\OneDrive\Desktop\ParkingServis (2)\ParkingServis\obj\Debug\ParkingServis.Forme.IzaberiPM.resources
+C:\Users\ludil\OneDrive\Desktop\ParkingServis (2)\ParkingServis\obj\Debug\ParkingServis.Forme.Karte.resources
+C:\Users\ludil\OneDrive\Desktop\ParkingServis (2)\ParkingServis\obj\Debug\ParkingServis.Forme.KartePojedinacne.resources
+C:\Users\ludil\OneDrive\Desktop\ParkingServis (2)\ParkingServis\obj\Debug\ParkingServis.Forme.KartePretplatne.resources
+C:\Users\ludil\OneDrive\Desktop\ParkingServis (2)\ParkingServis\obj\Debug\ParkingServis.Forme.KontrolorOperateri.resources
+C:\Users\ludil\OneDrive\Desktop\ParkingServis (2)\ParkingServis\obj\Debug\ParkingServis.Forme.Operater.resources
+C:\Users\ludil\OneDrive\Desktop\ParkingServis (2)\ParkingServis\obj\Debug\ParkingServis.Forme.MainForma.resources
+C:\Users\ludil\OneDrive\Desktop\ParkingServis (2)\ParkingServis\obj\Debug\ParkingServis.Forme.ParkingMestoInfo.resources
+C:\Users\ludil\OneDrive\Desktop\ParkingServis (2)\ParkingServis\obj\Debug\ParkingServis.Forme.RadniOdnosZaposli.resources
+C:\Users\ludil\OneDrive\Desktop\ParkingServis (2)\ParkingServis\obj\Debug\ParkingServis.Forme.formSpisakKontrolora.resources
+C:\Users\ludil\OneDrive\Desktop\ParkingServis (2)\ParkingServis\obj\Debug\ParkingServis.Forme.formSpisakSmena.resources
+C:\Users\ludil\OneDrive\Desktop\ParkingServis (2)\ParkingServis\obj\Debug\ParkingServis.Forme.formParkingMesta.resources
+C:\Users\ludil\OneDrive\Desktop\ParkingServis (2)\ParkingServis\obj\Debug\ParkingServis.Forme.SpisakSvihVlasnika.resources
+C:\Users\ludil\OneDrive\Desktop\ParkingServis (2)\ParkingServis\obj\Debug\ParkingServis.Forme.SpisakSvihVozila.resources
+C:\Users\ludil\OneDrive\Desktop\ParkingServis (2)\ParkingServis\obj\Debug\ParkingServis.Forme.SpisakSvihZaposlenih.resources
+C:\Users\ludil\OneDrive\Desktop\ParkingServis (2)\ParkingServis\obj\Debug\ParkingServis.Forme.VozilaVlasnika.resources
+C:\Users\ludil\OneDrive\Desktop\ParkingServis (2)\ParkingServis\obj\Debug\ParkingServis.Properties.Resources.resources
+C:\Users\ludil\OneDrive\Desktop\ParkingServis (2)\ParkingServis\obj\Debug\ParkingServis.RadniOdnosOtpusti.resources
+C:\Users\ludil\OneDrive\Desktop\ParkingServis (2)\ParkingServis\obj\Debug\ParkingServis.csproj.GenerateResource.cache
+C:\Users\ludil\OneDrive\Desktop\ParkingServis (2)\ParkingServis\obj\Debug\ParkingServis.csproj.CoreCompileInputs.cache
+C:\Users\ludil\OneDrive\Desktop\ParkingServis (2)\ParkingServis\obj\Debug\ParkingServis.csproj.CopyComplete
+C:\Users\ludil\OneDrive\Desktop\ParkingServis (2)\ParkingServis\obj\Debug\ParkingServis.exe
+C:\Users\ludil\OneDrive\Desktop\ParkingServis (2)\ParkingServis\obj\Debug\ParkingServis.pdb
+C:\Users\ludil\OneDrive\Desktop\ParkingServis (2)\ParkingServis\obj\Debug\ParkingServis.Forme.DodajVlasnikuVozilo.resources
+C:\Users\user\Desktop\SBP PROJEKAT II DEO\ParkingServis\obj\Debug\ParkingServis.Forme.AzurirajSmenu.resources
+C:\Users\user\Desktop\SBP PROJEKAT II DEO\ParkingServis\obj\Debug\ParkingServis.Forme.DodajSmenu.resources
+C:\Users\user\Desktop\SBP PROJEKAT II DEO\ParkingServis\obj\Debug\ParkingServis.Forme.DodajVlasnikuVozilo.resources
+C:\Users\user\Desktop\SBP PROJEKAT II DEO\ParkingServis\obj\Debug\ParkingServis.Forme.RadniOdnosZaposli.resources
+C:\Users\user\Desktop\SBP PROJEKAT II DEO\ParkingServis\obj\Debug\ParkingServis.Forme.formSpisakKontrolora.resources
+C:\Users\user\Desktop\SBP PROJEKAT II DEO\ParkingServis\obj\Debug\ParkingServis.Forme.formSpisakSmena.resources
+C:\Users\user\Desktop\SBP PROJEKAT II DEO\ParkingServis\obj\Debug\ParkingServis.RadniOdnosOtpusti.resources
+C:\Users\user\Desktop\SBP PROJEKAT II DEO\ParkingServis\obj\Debug\ParkingServis.Forme.PocetnaForma.resources
+C:\Users\ludil\OneDrive\Desktop\SBP PROJEKAT II DEO\SBP PROJEKAT II DEO\ParkingServis\bin\Debug\ParkingServis.exe.config
+C:\Users\ludil\OneDrive\Desktop\SBP PROJEKAT II DEO\SBP PROJEKAT II DEO\ParkingServis\bin\Debug\ParkingServis.exe
+C:\Users\ludil\OneDrive\Desktop\SBP PROJEKAT II DEO\SBP PROJEKAT II DEO\ParkingServis\bin\Debug\ParkingServis.pdb
+C:\Users\ludil\OneDrive\Desktop\SBP PROJEKAT II DEO\SBP PROJEKAT II DEO\ParkingServis\bin\Debug\Antlr3.Runtime.dll
+C:\Users\ludil\OneDrive\Desktop\SBP PROJEKAT II DEO\SBP PROJEKAT II DEO\ParkingServis\bin\Debug\FluentNHibernate.dll
+C:\Users\ludil\OneDrive\Desktop\SBP PROJEKAT II DEO\SBP PROJEKAT II DEO\ParkingServis\bin\Debug\Iesi.Collections.dll
+C:\Users\ludil\OneDrive\Desktop\SBP PROJEKAT II DEO\SBP PROJEKAT II DEO\ParkingServis\bin\Debug\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\ludil\OneDrive\Desktop\SBP PROJEKAT II DEO\SBP PROJEKAT II DEO\ParkingServis\bin\Debug\NHibernate.dll
+C:\Users\ludil\OneDrive\Desktop\SBP PROJEKAT II DEO\SBP PROJEKAT II DEO\ParkingServis\bin\Debug\Oracle.ManagedDataAccess.dll
+C:\Users\ludil\OneDrive\Desktop\SBP PROJEKAT II DEO\SBP PROJEKAT II DEO\ParkingServis\bin\Debug\Remotion.Linq.dll
+C:\Users\ludil\OneDrive\Desktop\SBP PROJEKAT II DEO\SBP PROJEKAT II DEO\ParkingServis\bin\Debug\Remotion.Linq.EagerFetching.dll
+C:\Users\ludil\OneDrive\Desktop\SBP PROJEKAT II DEO\SBP PROJEKAT II DEO\ParkingServis\bin\Debug\System.Buffers.dll
+C:\Users\ludil\OneDrive\Desktop\SBP PROJEKAT II DEO\SBP PROJEKAT II DEO\ParkingServis\bin\Debug\System.Diagnostics.DiagnosticSource.dll
+C:\Users\ludil\OneDrive\Desktop\SBP PROJEKAT II DEO\SBP PROJEKAT II DEO\ParkingServis\bin\Debug\System.Formats.Asn1.dll
+C:\Users\ludil\OneDrive\Desktop\SBP PROJEKAT II DEO\SBP PROJEKAT II DEO\ParkingServis\bin\Debug\System.Memory.dll
+C:\Users\ludil\OneDrive\Desktop\SBP PROJEKAT II DEO\SBP PROJEKAT II DEO\ParkingServis\bin\Debug\System.Numerics.Vectors.dll
+C:\Users\ludil\OneDrive\Desktop\SBP PROJEKAT II DEO\SBP PROJEKAT II DEO\ParkingServis\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+C:\Users\ludil\OneDrive\Desktop\SBP PROJEKAT II DEO\SBP PROJEKAT II DEO\ParkingServis\bin\Debug\System.Text.Encodings.Web.dll
+C:\Users\ludil\OneDrive\Desktop\SBP PROJEKAT II DEO\SBP PROJEKAT II DEO\ParkingServis\bin\Debug\System.Text.Json.dll
+C:\Users\ludil\OneDrive\Desktop\SBP PROJEKAT II DEO\SBP PROJEKAT II DEO\ParkingServis\bin\Debug\System.Threading.Tasks.Extensions.dll
+C:\Users\ludil\OneDrive\Desktop\SBP PROJEKAT II DEO\SBP PROJEKAT II DEO\ParkingServis\bin\Debug\System.ValueTuple.dll
+C:\Users\ludil\OneDrive\Desktop\SBP PROJEKAT II DEO\SBP PROJEKAT II DEO\ParkingServis\bin\Debug\Antlr3.Runtime.xml
+C:\Users\ludil\OneDrive\Desktop\SBP PROJEKAT II DEO\SBP PROJEKAT II DEO\ParkingServis\bin\Debug\FluentNHibernate.pdb
+C:\Users\ludil\OneDrive\Desktop\SBP PROJEKAT II DEO\SBP PROJEKAT II DEO\ParkingServis\bin\Debug\FluentNHibernate.xml
+C:\Users\ludil\OneDrive\Desktop\SBP PROJEKAT II DEO\SBP PROJEKAT II DEO\ParkingServis\bin\Debug\Iesi.Collections.xml
+C:\Users\ludil\OneDrive\Desktop\SBP PROJEKAT II DEO\SBP PROJEKAT II DEO\ParkingServis\bin\Debug\Microsoft.Bcl.AsyncInterfaces.xml
+C:\Users\ludil\OneDrive\Desktop\SBP PROJEKAT II DEO\SBP PROJEKAT II DEO\ParkingServis\bin\Debug\NHibernate.xml
+C:\Users\ludil\OneDrive\Desktop\SBP PROJEKAT II DEO\SBP PROJEKAT II DEO\ParkingServis\bin\Debug\Remotion.Linq.xml
+C:\Users\ludil\OneDrive\Desktop\SBP PROJEKAT II DEO\SBP PROJEKAT II DEO\ParkingServis\bin\Debug\Remotion.Linq.EagerFetching.xml
+C:\Users\ludil\OneDrive\Desktop\SBP PROJEKAT II DEO\SBP PROJEKAT II DEO\ParkingServis\bin\Debug\System.Buffers.xml
+C:\Users\ludil\OneDrive\Desktop\SBP PROJEKAT II DEO\SBP PROJEKAT II DEO\ParkingServis\bin\Debug\System.Diagnostics.DiagnosticSource.xml
+C:\Users\ludil\OneDrive\Desktop\SBP PROJEKAT II DEO\SBP PROJEKAT II DEO\ParkingServis\bin\Debug\System.Formats.Asn1.xml
+C:\Users\ludil\OneDrive\Desktop\SBP PROJEKAT II DEO\SBP PROJEKAT II DEO\ParkingServis\bin\Debug\System.Memory.xml
+C:\Users\ludil\OneDrive\Desktop\SBP PROJEKAT II DEO\SBP PROJEKAT II DEO\ParkingServis\bin\Debug\System.Numerics.Vectors.xml
+C:\Users\ludil\OneDrive\Desktop\SBP PROJEKAT II DEO\SBP PROJEKAT II DEO\ParkingServis\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+C:\Users\ludil\OneDrive\Desktop\SBP PROJEKAT II DEO\SBP PROJEKAT II DEO\ParkingServis\bin\Debug\System.Text.Encodings.Web.xml
+C:\Users\ludil\OneDrive\Desktop\SBP PROJEKAT II DEO\SBP PROJEKAT II DEO\ParkingServis\bin\Debug\System.Text.Json.xml
+C:\Users\ludil\OneDrive\Desktop\SBP PROJEKAT II DEO\SBP PROJEKAT II DEO\ParkingServis\bin\Debug\System.Threading.Tasks.Extensions.xml
+C:\Users\ludil\OneDrive\Desktop\SBP PROJEKAT II DEO\SBP PROJEKAT II DEO\ParkingServis\bin\Debug\System.ValueTuple.xml
+C:\Users\ludil\OneDrive\Desktop\SBP PROJEKAT II DEO\SBP PROJEKAT II DEO\ParkingServis\obj\Debug\ParkingServis.csproj.AssemblyReference.cache
+C:\Users\ludil\OneDrive\Desktop\SBP PROJEKAT II DEO\SBP PROJEKAT II DEO\ParkingServis\obj\Debug\ParkingServis.csproj.SuggestedBindingRedirects.cache
+C:\Users\ludil\OneDrive\Desktop\SBP PROJEKAT II DEO\SBP PROJEKAT II DEO\ParkingServis\obj\Debug\ParkingServis.Form1.resources
+C:\Users\ludil\OneDrive\Desktop\SBP PROJEKAT II DEO\SBP PROJEKAT II DEO\ParkingServis\obj\Debug\ParkingServis.Forme.AzurirajOperatera.resources
+C:\Users\ludil\OneDrive\Desktop\SBP PROJEKAT II DEO\SBP PROJEKAT II DEO\ParkingServis\obj\Debug\ParkingServis.Forme.AzurirajParkingMesto.resources
+C:\Users\ludil\OneDrive\Desktop\SBP PROJEKAT II DEO\SBP PROJEKAT II DEO\ParkingServis\obj\Debug\ParkingServis.Forme.AzurirajPojedinacnuKartu.resources
+C:\Users\ludil\OneDrive\Desktop\SBP PROJEKAT II DEO\SBP PROJEKAT II DEO\ParkingServis\obj\Debug\ParkingServis.Forme.AzurirajPretplatnuKartu.resources
+C:\Users\ludil\OneDrive\Desktop\SBP PROJEKAT II DEO\SBP PROJEKAT II DEO\ParkingServis\obj\Debug\ParkingServis.Forme.AzurirajSmenu.resources
+C:\Users\ludil\OneDrive\Desktop\SBP PROJEKAT II DEO\SBP PROJEKAT II DEO\ParkingServis\obj\Debug\ParkingServis.Forme.AzurirajVlasnika.resources
+C:\Users\ludil\OneDrive\Desktop\SBP PROJEKAT II DEO\SBP PROJEKAT II DEO\ParkingServis\obj\Debug\ParkingServis.Forme.AzurirajVozilo.resources
+C:\Users\ludil\OneDrive\Desktop\SBP PROJEKAT II DEO\SBP PROJEKAT II DEO\ParkingServis\obj\Debug\ParkingServis.Forme.DodajOperatera.resources
+C:\Users\ludil\OneDrive\Desktop\SBP PROJEKAT II DEO\SBP PROJEKAT II DEO\ParkingServis\obj\Debug\ParkingServis.Forme.DodajParkingMesto.resources
+C:\Users\ludil\OneDrive\Desktop\SBP PROJEKAT II DEO\SBP PROJEKAT II DEO\ParkingServis\obj\Debug\ParkingServis.Forme.DodajPojedinacnuKartu.resources
+C:\Users\ludil\OneDrive\Desktop\SBP PROJEKAT II DEO\SBP PROJEKAT II DEO\ParkingServis\obj\Debug\ParkingServis.Forme.DodajPretplatnuKartu.resources
+C:\Users\ludil\OneDrive\Desktop\SBP PROJEKAT II DEO\SBP PROJEKAT II DEO\ParkingServis\obj\Debug\ParkingServis.Forme.DodajSmenu.resources
+C:\Users\ludil\OneDrive\Desktop\SBP PROJEKAT II DEO\SBP PROJEKAT II DEO\ParkingServis\obj\Debug\ParkingServis.Forme.DodajVlasnika.resources
+C:\Users\ludil\OneDrive\Desktop\SBP PROJEKAT II DEO\SBP PROJEKAT II DEO\ParkingServis\obj\Debug\ParkingServis.Forme.DodajVlasnikuVozilo.resources
+C:\Users\ludil\OneDrive\Desktop\SBP PROJEKAT II DEO\SBP PROJEKAT II DEO\ParkingServis\obj\Debug\ParkingServis.Forme.DodajVozilo.resources
+C:\Users\ludil\OneDrive\Desktop\SBP PROJEKAT II DEO\SBP PROJEKAT II DEO\ParkingServis\obj\Debug\ParkingServis.Forme.IzaberiPM.resources
+C:\Users\ludil\OneDrive\Desktop\SBP PROJEKAT II DEO\SBP PROJEKAT II DEO\ParkingServis\obj\Debug\ParkingServis.Forme.Karte.resources
+C:\Users\ludil\OneDrive\Desktop\SBP PROJEKAT II DEO\SBP PROJEKAT II DEO\ParkingServis\obj\Debug\ParkingServis.Forme.KartePojedinacne.resources
+C:\Users\ludil\OneDrive\Desktop\SBP PROJEKAT II DEO\SBP PROJEKAT II DEO\ParkingServis\obj\Debug\ParkingServis.Forme.KartePretplatne.resources
+C:\Users\ludil\OneDrive\Desktop\SBP PROJEKAT II DEO\SBP PROJEKAT II DEO\ParkingServis\obj\Debug\ParkingServis.Forme.Operater.resources
+C:\Users\ludil\OneDrive\Desktop\SBP PROJEKAT II DEO\SBP PROJEKAT II DEO\ParkingServis\obj\Debug\ParkingServis.Forme.PocetnaForma.resources
+C:\Users\ludil\OneDrive\Desktop\SBP PROJEKAT II DEO\SBP PROJEKAT II DEO\ParkingServis\obj\Debug\ParkingServis.Forme.ParkingMestoInfo.resources
+C:\Users\ludil\OneDrive\Desktop\SBP PROJEKAT II DEO\SBP PROJEKAT II DEO\ParkingServis\obj\Debug\ParkingServis.Forme.RadniOdnosZaposli.resources
+C:\Users\ludil\OneDrive\Desktop\SBP PROJEKAT II DEO\SBP PROJEKAT II DEO\ParkingServis\obj\Debug\ParkingServis.Forme.formSpisakKontrolora.resources
+C:\Users\ludil\OneDrive\Desktop\SBP PROJEKAT II DEO\SBP PROJEKAT II DEO\ParkingServis\obj\Debug\ParkingServis.Forme.formSpisakSmena.resources
+C:\Users\ludil\OneDrive\Desktop\SBP PROJEKAT II DEO\SBP PROJEKAT II DEO\ParkingServis\obj\Debug\ParkingServis.Forme.formParkingMesta.resources
+C:\Users\ludil\OneDrive\Desktop\SBP PROJEKAT II DEO\SBP PROJEKAT II DEO\ParkingServis\obj\Debug\ParkingServis.Forme.SpisakSvihVlasnika.resources
+C:\Users\ludil\OneDrive\Desktop\SBP PROJEKAT II DEO\SBP PROJEKAT II DEO\ParkingServis\obj\Debug\ParkingServis.Forme.SpisakSvihVozila.resources
+C:\Users\ludil\OneDrive\Desktop\SBP PROJEKAT II DEO\SBP PROJEKAT II DEO\ParkingServis\obj\Debug\ParkingServis.Forme.SpisakSvihZaposlenih.resources
+C:\Users\ludil\OneDrive\Desktop\SBP PROJEKAT II DEO\SBP PROJEKAT II DEO\ParkingServis\obj\Debug\ParkingServis.Forme.VozilaVlasnika.resources
+C:\Users\ludil\OneDrive\Desktop\SBP PROJEKAT II DEO\SBP PROJEKAT II DEO\ParkingServis\obj\Debug\ParkingServis.Properties.Resources.resources
+C:\Users\ludil\OneDrive\Desktop\SBP PROJEKAT II DEO\SBP PROJEKAT II DEO\ParkingServis\obj\Debug\ParkingServis.RadniOdnosOtpusti.resources
+C:\Users\ludil\OneDrive\Desktop\SBP PROJEKAT II DEO\SBP PROJEKAT II DEO\ParkingServis\obj\Debug\ParkingServis.csproj.GenerateResource.cache
+C:\Users\ludil\OneDrive\Desktop\SBP PROJEKAT II DEO\SBP PROJEKAT II DEO\ParkingServis\obj\Debug\ParkingServis.csproj.CoreCompileInputs.cache
+C:\Users\ludil\OneDrive\Desktop\SBP PROJEKAT II DEO\SBP PROJEKAT II DEO\ParkingServis\obj\Debug\ParkingServis.csproj.CopyComplete
+C:\Users\ludil\OneDrive\Desktop\SBP PROJEKAT II DEO\SBP PROJEKAT II DEO\ParkingServis\obj\Debug\ParkingServis.exe
+C:\Users\ludil\OneDrive\Desktop\SBP PROJEKAT II DEO\SBP PROJEKAT II DEO\ParkingServis\obj\Debug\ParkingServis.pdb

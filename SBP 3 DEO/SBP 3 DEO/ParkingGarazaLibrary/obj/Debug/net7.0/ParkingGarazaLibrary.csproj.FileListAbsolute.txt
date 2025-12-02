@@ -1,0 +1,24 @@
+C:\Users\ludil\OneDrive\Desktop\Visual\ParkingGarazaLibrary\bin\Debug\net7.0\ParkingGarazaLibrary.deps.json
+C:\Users\ludil\OneDrive\Desktop\Visual\ParkingGarazaLibrary\bin\Debug\net7.0\ParkingGarazaLibrary.dll
+C:\Users\ludil\OneDrive\Desktop\Visual\ParkingGarazaLibrary\bin\Debug\net7.0\ParkingGarazaLibrary.pdb
+C:\Users\ludil\OneDrive\Desktop\Visual\ParkingGarazaLibrary\obj\Debug\net7.0\ParkingGarazaLibrary.csproj.AssemblyReference.cache
+C:\Users\ludil\OneDrive\Desktop\Visual\ParkingGarazaLibrary\obj\Debug\net7.0\ParkingGarazaLibrary.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ludil\OneDrive\Desktop\Visual\ParkingGarazaLibrary\obj\Debug\net7.0\ParkingGarazaLibrary.AssemblyInfoInputs.cache
+C:\Users\ludil\OneDrive\Desktop\Visual\ParkingGarazaLibrary\obj\Debug\net7.0\ParkingGarazaLibrary.AssemblyInfo.cs
+C:\Users\ludil\OneDrive\Desktop\Visual\ParkingGarazaLibrary\obj\Debug\net7.0\ParkingGarazaLibrary.csproj.CoreCompileInputs.cache
+C:\Users\ludil\OneDrive\Desktop\Visual\ParkingGarazaLibrary\obj\Debug\net7.0\ParkingGarazaLibrary.dll
+C:\Users\ludil\OneDrive\Desktop\Visual\ParkingGarazaLibrary\obj\Debug\net7.0\refint\ParkingGarazaLibrary.dll
+C:\Users\ludil\OneDrive\Desktop\Visual\ParkingGarazaLibrary\obj\Debug\net7.0\ParkingGarazaLibrary.pdb
+C:\Users\ludil\OneDrive\Desktop\Visual\ParkingGarazaLibrary\obj\Debug\net7.0\ref\ParkingGarazaLibrary.dll
+C:\Users\ludil\OneDrive\Desktop\SBP 3 DEO\SBP 3 DEO\ParkingGarazaLibrary\bin\Debug\net7.0\ParkingGarazaLibrary.deps.json
+C:\Users\ludil\OneDrive\Desktop\SBP 3 DEO\SBP 3 DEO\ParkingGarazaLibrary\bin\Debug\net7.0\ParkingGarazaLibrary.dll
+C:\Users\ludil\OneDrive\Desktop\SBP 3 DEO\SBP 3 DEO\ParkingGarazaLibrary\bin\Debug\net7.0\ParkingGarazaLibrary.pdb
+C:\Users\ludil\OneDrive\Desktop\SBP 3 DEO\SBP 3 DEO\ParkingGarazaLibrary\obj\Debug\net7.0\ParkingGarazaLibrary.csproj.AssemblyReference.cache
+C:\Users\ludil\OneDrive\Desktop\SBP 3 DEO\SBP 3 DEO\ParkingGarazaLibrary\obj\Debug\net7.0\ParkingGarazaLibrary.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ludil\OneDrive\Desktop\SBP 3 DEO\SBP 3 DEO\ParkingGarazaLibrary\obj\Debug\net7.0\ParkingGarazaLibrary.AssemblyInfoInputs.cache
+C:\Users\ludil\OneDrive\Desktop\SBP 3 DEO\SBP 3 DEO\ParkingGarazaLibrary\obj\Debug\net7.0\ParkingGarazaLibrary.AssemblyInfo.cs
+C:\Users\ludil\OneDrive\Desktop\SBP 3 DEO\SBP 3 DEO\ParkingGarazaLibrary\obj\Debug\net7.0\ParkingGarazaLibrary.csproj.CoreCompileInputs.cache
+C:\Users\ludil\OneDrive\Desktop\SBP 3 DEO\SBP 3 DEO\ParkingGarazaLibrary\obj\Debug\net7.0\ParkingGarazaLibrary.dll
+C:\Users\ludil\OneDrive\Desktop\SBP 3 DEO\SBP 3 DEO\ParkingGarazaLibrary\obj\Debug\net7.0\refint\ParkingGarazaLibrary.dll
+C:\Users\ludil\OneDrive\Desktop\SBP 3 DEO\SBP 3 DEO\ParkingGarazaLibrary\obj\Debug\net7.0\ParkingGarazaLibrary.pdb
+C:\Users\ludil\OneDrive\Desktop\SBP 3 DEO\SBP 3 DEO\ParkingGarazaLibrary\obj\Debug\net7.0\ref\ParkingGarazaLibrary.dll
